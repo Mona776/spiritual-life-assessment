@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stoic Sanctuary | Spiritual Life Assessment Report</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#1e2313",
+                        "on-secondary": "#ffffff",
+                        "primary": "#002046",
+                        "tertiary-fixed-dim": "#c4c9b1",
+                        "surface-container-low": "#f5f3ee",
+                        "on-secondary-fixed": "#2d1600",
+                        "secondary-fixed": "#ffdcc0",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#aec7f7",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#fab97e",
+                        "on-secondary-container": "#784919",
+                        "secondary": "#845322",
+                        "surface-bright": "#fbf9f4",
+                        "surface-container": "#f0eee9",
+                        "on-surface": "#1b1c19",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e4e2dd",
+                        "tertiary-container": "#333827",
+                        "on-tertiary-fixed-variant": "#444937",
+                        "on-tertiary-fixed": "#191d0e",
+                        "surface-container-high": "#eae8e3",
+                        "on-secondary-fixed-variant": "#683c0c",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#2e476f",
+                        "inverse-surface": "#30312e",
+                        "on-background": "#1b1c19",
+                        "on-tertiary-container": "#9ca18b",
+                        "surface-tint": "#465f88",
+                        "surface-dim": "#dbdad5",
+                        "surface-variant": "#e4e2dd",
+                        "on-surface-variant": "#44474e",
+                        "surface": "#fbf9f4",
+                        "on-primary-container": "#87a0cd",
+                        "on-primary": "#ffffff",
+                        "background": "#fbf9f4",
+                        "primary-fixed": "#d6e3ff",
+                        "outline-variant": "#c4c6cf",
+                        "inverse-primary": "#aec7f7",
+                        "tertiary-fixed": "#e0e5cc",
+                        "on-primary-fixed": "#001b3d",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#fdbc81",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#1b365d",
+                        "outline": "#74777f",
+                        "inverse-on-surface": "#f2f1ec"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "stack-md": "24px",
+                        "margin-desktop": "80px",
+                        "container-max": "1280px",
+                        "stack-lg": "48px",
+                        "stack-sm": "8px",
+                        "gutter": "32px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Manrope"],
+                        "title-md": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "headline-lg-mobile": ["EB Garamond"],
+                        "display-lg": ["EB Garamond"],
+                        "headline-lg": ["EB Garamond"],
+                        "display": ["EB Garamond"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "26px", "fontWeight": "400"}],
+                        "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-sm": ["13px", {"lineHeight": "18px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "30px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #fbf9f4;
+            color: #1b1c19;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .tension-card {
+            border: 1px solid #e4e2dd;
+            background-color: #f5f3ee;
+            transition: all 0.3s ease;
+        }
+        .tension-card:hover {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transform: translateY(-2px);
+        }
+        .spectrum-track {
+            height: 2px;
+            background: #c4c6cf;
+            position: relative;
+        }
+        .spectrum-fill {
+            height: 100%;
+            background: #1b365d; /* Slate Blue from Primary Container */
+        }
+        .spectrum-marker {
+            width: 10px;
+            height: 10px;
+            background: #1b365d;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 0 0 4px #fbf9f4;
+        }
+        .editorial-divider {
+            height: 1px;
+            background: linear-gradient(90deg, #c4c6cf 0%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="bg-surface border-b border-outline-variant/30 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 w-full z-50">
+<div class="font-display text-[24px] text-primary tracking-tight font-semibold">Stoic Sanctuary</div>
+<nav class="hidden md:flex gap-10 items-center">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 font-label-sm text-label-sm uppercase" href="#">About</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 font-label-sm text-label-sm uppercase" href="#">Methodology</a>
+<button class="bg-primary-container text-on-primary-container px-6 py-2.5 font-label-sm text-label-sm uppercase hover:opacity-90 transition-all">Start Assessment</button>
+</nav>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<main class="max-w-[1000px] mx-auto px-margin-mobile md:px-0 py-stack-lg">
+<!-- Hero Section -->
+<section class="mb-stack-lg">
+<div class="flex flex-col md:flex-row items-start gap-stack-md md:gap-stack-lg">
+<div class="relative w-full md:w-72 aspect-square overflow-hidden bg-surface-container-high shrink-0">
+<img alt="Stoic Figure" class="w-full h-full object-cover grayscale mix-blend-multiply opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU763xZtHgtTXFx_b6_lDEyJqw2b04rQusrkyVUqrT0WPo_pBlq1MH5rtay8xfu9reL02n66vcRDszRRnB--QzrG3jtw_zB1fctJbxfYKamrziRrbAnSFjPDuiKPgu5EaQH2Ute7KdZ3QlpNAPKsISUX69Vv4sc5hQamMe0dm2qW60swjmTuo1AgRSMzIeyXI86-9zPJyiYP2tLHqtlG098gUVNbzKyIS5kcjj9NRmfa7acio3xVvyOIaPXg39yNrD4qtQSQR4QWlA"/>
+</div>
+<div class="flex-1">
+<span class="font-label-sm text-label-sm text-outline mb-3 block uppercase">Assessment Result</span>
+<h1 class="font-display text-display-lg text-primary mb-6 leading-[1.1]">原则敏感的责任承压者</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic leading-relaxed mb-6">
+                    You walk the path of the steadfast observer. Your spirit is forged in the fires of duty, yet tempered by a profound sensitivity to universal principles. In the tension between external demands and internal clarity, you find your sanctuary through deliberate action and quiet contemplation.
+                </p>
+<div class="h-px w-24 bg-primary-container/30"></div>
+</div>
+</div>
+</section>
+<!-- Section 1: 12-Dimension Tendency Spectrum -->
+<section class="mb-stack-lg">
+<div class="flex items-center gap-4 mb-10">
+<h2 class="font-display text-headline-lg text-primary">Dimension Tendencies</h2>
+<div class="editorial-divider flex-1"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12">
+<!-- Spectrum Items -->
+<div class="space-y-4">
+<div class="flex justify-between font-label-sm text-[11px] tracking-[0.15em] uppercase">
+<span class="text-outline">Reality Adaptation</span>
+<span class="text-primary font-bold">Clear Principles</span>
+</div>
+<div class="spectrum-track">
+<div class="spectrum-fill" style="width: 75%;"></div>
+<div class="spectrum-marker" style="left: 75%;"></div>
+</div>
+<div class="flex justify-end">
+<span class="font-label-sm text-[10px] text-on-surface-variant/60 italic">Level: Clear Appearance</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between font-label-sm text-[11px] tracking-[0.15em] uppercase">
+<span class="text-outline">External Validation</span>
+<span class="text-primary font-bold">Internal Sovereignty</span>
+</div>
+<div class="spectrum-track">
+<div class="spectrum-fill" style="width: 60%;"></div>
+<div class="spectrum-marker" style="left: 60%;"></div>
+</div>
+<div class="flex justify-end">
+<span class="font-label-sm text-[10px] text-on-surface-variant/60 italic">Level: Conscious Integration</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between font-label-sm text-[11px] tracking-[0.15em] uppercase">
+<span class="text-outline">Pragmatic Action</span>
+<span class="text-primary font-bold">Ethical Purity</span>
+</div>
+<div class="spectrum-track">
+<div class="spectrum-fill" style="width: 45%;"></div>
+<div class="spectrum-marker" style="left: 45%;"></div>
+</div>
+<div class="flex justify-end">
+<span class="font-label-sm text-[10px] text-on-surface-variant/60 italic">Level: Balanced Stance</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between font-label-sm text-[11px] tracking-[0.15em] uppercase">
+<span class="text-outline">Emotional Response</span>
+<span class="text-primary font-bold">Stoic Equanimity</span>
+</div>
+<div class="spectrum-track">
+<div class="spectrum-fill" style="width: 85%;"></div>
+<div class="spectrum-marker" style="left: 85%;"></div>
+</div>
+<div class="flex justify-end">
+<span class="font-label-sm text-[10px] text-on-surface-variant/60 italic">Level: High Resilience</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between font-label-sm text-[11px] tracking-[0.15em] uppercase">
+<span class="text-outline">Social Belonging</span>
+<span class="text-primary font-bold">Solitary Reflection</span>
+</div>
+<div class="spectrum-track">
+<div class="spectrum-fill" style="width: 30%;"></div>
+<div class="spectrum-marker" style="left: 30%;"></div>
+</div>
+<div class="flex justify-end">
+<span class="font-label-sm text-[10px] text-on-surface-variant/60 italic">Level: Moderate Sociality</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between font-label-sm text-[11px] tracking-[0.15em] uppercase">
+<span class="text-outline">Material Security</span>
+<span class="text-primary font-bold">Transcendent Meaning</span>
+</div>
+<div class="spectrum-track">
+<div class="spectrum-fill" style="width: 70%;"></div>
+<div class="spectrum-marker" style="left: 70%;"></div>
+</div>
+<div class="flex justify-end">
+<span class="font-label-sm text-[10px] text-on-surface-variant/60 italic">Level: Purpose Driven</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Core Tensions -->
+<section class="mb-stack-lg">
+<div class="flex items-center gap-4 mb-8">
+<h2 class="font-display text-headline-lg text-primary">Core Tensions</h2>
+<div class="editorial-divider flex-1"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="tension-card p-10 flex flex-col gap-6">
+<div class="flex items-center gap-4 text-primary">
+<span class="material-symbols-outlined text-3xl">balance</span>
+<h3 class="font-display text-headline-lg !text-[24px]">Values vs Reality Survival</h3>
+</div>
+<p class="text-on-surface-variant leading-relaxed text-body-md">
+                    The friction between your unwavering moral compass and the compromised nature of modern professional life. You often feel the weight of integrity where others see only efficiency. This tension creates a "Scholar's Burden"—the difficulty of remaining pure in a pragmatic world.
+                </p>
+<div class="mt-auto pt-6 border-t border-outline-variant/30">
+<span class="font-label-sm text-[11px] text-outline uppercase tracking-wider">Dominant Archetype: The Moral Gatekeeper</span>
+</div>
+</div>
+<div class="tension-card p-10 flex flex-col gap-6">
+<div class="flex items-center gap-4 text-primary">
+<span class="material-symbols-outlined text-3xl">shield_person</span>
+<h3 class="font-display text-headline-lg !text-[24px]">Duty vs Personal Freedom</h3>
+</div>
+<p class="text-on-surface-variant leading-relaxed text-body-md">
+                    A constant negotiation between your deep-seated sense of responsibility to the community and your innate need for intellectual and spiritual solitude. The 'Responsibility Pressure' you feel is often self-imposed, derived from an ancient sense of 'Dharma' or cosmic duty.
+                </p>
+<div class="mt-auto pt-6 border-t border-outline-variant/30">
+<span class="font-label-sm text-[11px] text-outline uppercase tracking-wider">Dominant Archetype: The Quiet Sentinel</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Spiritual Resources and Blocked Areas -->
+<section class="mb-stack-lg">
+<div class="bg-surface-container-low border border-outline-variant/50 overflow-hidden">
+<div class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-outline-variant/50">
+<div class="p-10">
+<div class="flex items-center gap-4 mb-8 text-primary">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">eco</span>
+<h3 class="font-display text-headline-lg !text-[24px]">Spiritual Resources</h3>
+</div>
+<ul class="space-y-6">
+<li class="flex gap-5 border-b border-outline-variant/20 pb-6 last:border-0 last:pb-0">
+<span class="font-display text-xl text-primary/40 italic">01</span>
+<div>
+<h4 class="font-label-sm text-label-sm mb-1.5 text-primary uppercase">Intellectual Rigor</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Your ability to deconstruct chaos into logical components through study and reason.</p>
+</div>
+</li>
+<li class="flex gap-5 border-b border-outline-variant/20 pb-6 last:border-0 last:pb-0">
+<span class="font-display text-xl text-primary/40 italic">02</span>
+<div>
+<h4 class="font-label-sm text-label-sm mb-1.5 text-primary uppercase">Aesthetic Solitude</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Finding restorative energy in curated environments of beauty and silence.</p>
+</div>
+</li>
+<li class="flex gap-5 border-b border-outline-variant/20 pb-6 last:border-0 last:pb-0">
+<span class="font-display text-xl text-primary/40 italic">03</span>
+<div>
+<h4 class="font-label-sm text-label-sm mb-1.5 text-primary uppercase">Ritualized Discipline</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">The strength derived from consistent, small acts of personal order.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="p-10 bg-surface-container/30">
+<div class="flex items-center gap-4 mb-8 text-on-surface">
+<span class="material-symbols-outlined text-3xl">block</span>
+<h3 class="font-display text-headline-lg !text-[24px]">Blocked Areas</h3>
+</div>
+<ul class="space-y-6">
+<li class="flex gap-5 border-b border-outline-variant/20 pb-6 last:border-0 last:pb-0">
+<span class="font-display text-xl text-outline/30 italic">01</span>
+<div>
+<h4 class="font-label-sm text-label-sm mb-1.5 text-on-surface uppercase">Vulnerability Suppression</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">A tendency to mask personal fatigue under the guise of "stoic endurance."</p>
+</div>
+</li>
+<li class="flex gap-5 border-b border-outline-variant/20 pb-6 last:border-0 last:pb-0">
+<span class="font-display text-xl text-outline/30 italic">02</span>
+<div>
+<h4 class="font-label-sm text-label-sm mb-1.5 text-on-surface uppercase">Perfectionist Stagnation</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Reluctance to act when the ethical outcome isn't perfectly clear or guaranteed.</p>
+</div>
+</li>
+<li class="flex gap-5 border-b border-outline-variant/20 pb-6 last:border-0 last:pb-0">
+<span class="font-display text-xl text-outline/30 italic">03</span>
+<div>
+<h4 class="font-label-sm text-label-sm mb-1.5 text-on-surface uppercase">Emotional Isolation</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">The wall built between the inner sage and the outer companion.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Philosophy Lens & Action Practices -->
+<section class="mb-stack-lg">
+<div class="flex flex-col md:flex-row gap-gutter">
+<div class="md:w-[35%] bg-primary-container p-12 text-on-primary-container flex flex-col justify-center">
+<span class="font-label-sm text-[10px] text-on-primary-container/60 block mb-4 opacity-70 tracking-[0.2em] uppercase">Philosophy Lens</span>
+<h2 class="font-display text-[40px] mb-8 leading-[1.1]">Neo-Stoic Existentialism</h2>
+<p class="font-display text-xl opacity-80 leading-relaxed italic mb-10">
+                    "The impediment to action advances action. What stands in the way becomes the way."
+                </p>
+<div>
+<button class="border border-on-primary-container/30 text-on-primary-container font-label-sm text-label-sm px-8 py-3 hover:bg-on-primary-container/10 transition-colors uppercase tracking-widest text-[11px]">Explore Methodology</button>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-4 mb-8">
+<h2 class="font-display text-headline-lg text-primary">Action Practices</h2>
+<div class="editorial-divider flex-1"></div>
+</div>
+<div class="space-y-4">
+<div class="bg-tertiary-fixed p-8 flex gap-8 items-start hover:bg-tertiary-fixed/80 transition-colors">
+<div class="bg-tertiary-container text-tertiary-fixed-dim w-14 h-14 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-2xl">self_care</span>
+</div>
+<div>
+<h4 class="font-display text-headline-lg !text-[24px] text-tertiary-container mb-3">Morning View from Above</h4>
+<p class="text-tertiary-container/80 text-sm leading-relaxed max-w-lg">Visualize your day from a cosmic perspective. Identify the three duties that truly matter, and release the noise that does not serve your core values.</p>
+</div>
+</div>
+<div class="bg-tertiary-fixed p-8 flex gap-8 items-start hover:bg-tertiary-fixed/80 transition-colors">
+<div class="bg-tertiary-container text-tertiary-fixed-dim w-14 h-14 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-2xl">edit_note</span>
+</div>
+<div>
+<h4 class="font-display text-headline-lg !text-[24px] text-tertiary-container mb-3">Premeditatio Malorum</h4>
+<p class="text-tertiary-container/80 text-sm leading-relaxed max-w-lg">Anticipate potential compromises in your ethical framework today. Decide in advance how your 'principles' will respond to 'pressures'.</p>
+</div>
+</div>
+<div class="bg-tertiary-fixed p-8 flex gap-8 items-start hover:bg-tertiary-fixed/80 transition-colors">
+<div class="bg-tertiary-container text-tertiary-fixed-dim w-14 h-14 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-2xl">park</span>
+</div>
+<div>
+<h4 class="font-display text-headline-lg !text-[24px] text-tertiary-container mb-3">Intentional Silence</h4>
+<p class="text-tertiary-container/80 text-sm leading-relaxed max-w-lg">Dedicate 30 minutes to complete sensory isolation. No screens, no books, no music. Sit with the "Scholar's Burden" until it feels light.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer / Data View Accordion -->
+<section class="mt-stack-lg border-t border-outline-variant/30">
+<button class="w-full flex justify-between items-center py-8 text-on-surface hover:text-primary transition-colors group" onclick="toggleData()">
+<span class="font-label-sm text-label-sm tracking-widest text-[11px] uppercase text-outline group-hover:text-primary transition-colors">Raw Assessment Data &amp; Analytics</span>
+<span class="material-symbols-outlined transition-transform duration-300" id="chevron">expand_more</span>
+</button>
+<div class="hidden overflow-hidden transition-all duration-500 max-h-0 bg-surface-container-low/50 p-10 border border-outline-variant/20" id="data-view">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 font-mono text-[11px] text-on-surface-variant/80 uppercase tracking-tight">
+<div class="flex flex-col gap-1"><span class="text-outline/50">Score Dim 1</span> <span class="font-bold">0.88</span></div>
+<div class="flex flex-col gap-1"><span class="text-outline/50">Score Dim 2</span> <span class="font-bold">0.62</span></div>
+<div class="flex flex-col gap-1"><span class="text-outline/50">Score Dim 3</span> <span class="font-bold">0.45</span></div>
+<div class="flex flex-col gap-1"><span class="text-outline/50">Score Dim 4</span> <span class="font-bold">0.91</span></div>
+<div class="flex flex-col gap-1"><span class="text-outline/50">Latency</span> <span class="font-bold">1240ms</span></div>
+<div class="flex flex-col gap-1"><span class="text-outline/50">Reliability</span> <span class="font-bold">0.98</span></div>
+<div class="flex flex-col gap-1"><span class="text-outline/50">Archetype</span> <span class="font-bold">R-012</span></div>
+<div class="flex flex-col gap-1"><span class="text-outline/50">Verification</span> <span class="font-bold">Valid</span></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-surface-container border-t border-outline-variant/20 mt-stack-lg">
+<div class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-10">
+<div class="font-display text-3xl text-primary font-semibold">Stoic Sanctuary</div>
+<div class="flex flex-wrap gap-x-12 gap-y-4">
+<a class="text-on-surface-variant font-label-sm text-[11px] tracking-widest uppercase hover:text-primary transition-all" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-label-sm text-[11px] tracking-widest uppercase hover:text-primary transition-all" href="#">Terms of Service</a>
+<a class="text-on-surface-variant font-label-sm text-[11px] tracking-widest uppercase hover:text-primary transition-all" href="#">Ethical Framework</a>
+</div>
+</div>
+<div class="mt-12 flex flex-col md:flex-row justify-between items-center pt-8 border-t border-outline-variant/10">
+<p class="text-outline font-label-sm text-[10px] tracking-widest uppercase">
+                © 2024 Stoic Sanctuary. Resilience through reason.
+            </p>
+<div class="flex gap-4 mt-4 md:mt-0 opacity-40">
+<div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    function toggleData() {
+        const view = document.getElementById('data-view');
+        const chevron = document.getElementById('chevron');
+        if (view.classList.contains('hidden')) {
+            view.classList.remove('hidden');
+            setTimeout(() => {
+                view.style.maxHeight = '500px';
+            }, 10);
+            chevron.style.transform = 'rotate(180deg)';
+        } else {
+            view.style.maxHeight = '0px';
+            chevron.style.transform = 'rotate(0deg)';
+            setTimeout(() => {
+                view.classList.add('hidden');
+            }, 500);
+        }
+    }
+</script>
+</body></html>

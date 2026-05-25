@@ -1,0 +1,17 @@
+portrait_id,priority,high_dimensions,low_dimensions,high_dimensions_any,exclude_low_dimensions,exclude_high_dimensions,min_low_count,require_no_high
+value_principled_guardian,92,moral_intuition,,,wealth_view|aesthetic_value,,,
+value_external_proof_seeker,90,,wealth_view,,aesthetic_value,,,
+value_aesthetic_thinning,90,,aesthetic_value,,wealth_view,,,
+value_coordinate_rebuilder,95,,,,,,2,true
+cognition_clear_thinker,92,cognitive_integration|knowledge_structure,,,,,,
+cognition_order_seeker,93,,knowledge_structure|cognitive_integration,,,,,
+cognition_overthinking_blocked,88,,cognitive_integration,,,knowledge_structure|learning_willingness,,
+cognition_anxious_learner,91,,learning_willingness|knowledge_structure,,,,,
+life_practitioner,92,creativity,,meaning|self_identity,,,,
+life_meaning_seeker,88,,meaning,,creativity,,,
+life_repetitive_self_searcher,93,,creativity|self_identity,,,,,
+life_vitality_blocked,94,,creativity|meaning,,,,,
+social_bounded_connected,92,relationship_building|love_capacity,,,responsibility,,,
+social_boundary_editor,91,,relationship_building,,,,,
+social_responsibility_pressed,90,,responsibility,,,,,
+social_blocked_expression,88,,love_capacity,,,,,

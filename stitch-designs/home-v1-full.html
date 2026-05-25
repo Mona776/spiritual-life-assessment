@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stoic Sanctuary - 探索你的内在哲学版图</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-primary-fixed": "#171d11",
+                "inverse-on-surface": "#f5f0e7",
+                "surface-container-lowest": "#ffffff",
+                "surface-bright": "#fef9f0",
+                "error": "#ba1a1a",
+                "error-container": "#ffdad6",
+                "surface-container": "#f3ede4",
+                "on-tertiary": "#ffffff",
+                "secondary-fixed-dim": "#bec6dd",
+                "on-primary-fixed-variant": "#42493a",
+                "on-background": "#1d1c16",
+                "on-error": "#ffffff",
+                "inverse-primary": "#c2c9b5",
+                "on-tertiary-fixed-variant": "#474743",
+                "surface-container-low": "#f8f3ea",
+                "surface": "#fef9f0",
+                "outline": "#767870",
+                "tertiary-fixed": "#e5e2dd",
+                "on-primary": "#ffffff",
+                "inverse-surface": "#32302b",
+                "on-secondary": "#ffffff",
+                "surface-tint": "#5a6150",
+                "tertiary-container": "#42423f",
+                "on-primary-container": "#a9b19e",
+                "secondary": "#565e72",
+                "primary": "#272e20",
+                "on-secondary-fixed": "#131b2c",
+                "on-secondary-fixed-variant": "#3f4759",
+                "on-error-container": "#93000a",
+                "surface-variant": "#e7e2d9",
+                "on-tertiary-fixed": "#1c1c19",
+                "surface-container-high": "#ede8df",
+                "on-tertiary-container": "#b0aeaa",
+                "on-surface-variant": "#454841",
+                "secondary-container": "#dae2fa",
+                "surface-container-highest": "#e7e2d9",
+                "primary-fixed": "#dee5d0",
+                "background": "#fef9f0",
+                "tertiary": "#2c2c29",
+                "primary-fixed-dim": "#c2c9b5",
+                "secondary-fixed": "#dae2fa",
+                "surface-dim": "#ded9d1",
+                "outline-variant": "#c6c7be",
+                "on-surface": "#1d1c16",
+                "on-secondary-container": "#5c6478",
+                "tertiary-fixed-dim": "#c9c6c2",
+                "primary-container": "#3d4435"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "spacing": {
+                "gutter": "24px",
+                "stack-md": "32px",
+                "stack-lg": "64px",
+                "margin-mobile": "20px",
+                "unit": "8px",
+                "container-max": "1280px",
+                "stack-sm": "12px"
+            },
+            "fontFamily": {
+                "display": ["EB Garamond"],
+                "body-lg": ["Inter"],
+                "headline-lg-mobile": ["EB Garamond"],
+                "headline-md": ["EB Garamond"],
+                "headline-lg": ["EB Garamond"],
+                "body-md": ["Inter"],
+                "label-caps": ["Inter"]
+            },
+            "fontSize": {
+                "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .meander-border {
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='10' viewBox='0 0 40 10' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 5H5V1H15V9H25V1H35V5H40' stroke='%23767870' stroke-opacity='0.2' stroke-width='1'/%3E%3C/svg%3E");
+            background-repeat: repeat-x;
+            height: 10px;
+        }
+        .botanical-bg {
+            background-image: radial-gradient(circle at 20% 30%, rgba(39, 46, 32, 0.02) 0%, transparent 50%),
+                              radial-gradient(circle at 80% 70%, rgba(86, 94, 114, 0.02) 0%, transparent 50%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .module-card.selected {
+            border-color: #272e20;
+            background-color: #ffffff;
+            box-shadow: 0 4px 20px -2px rgba(39, 46, 32, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="bg-surface sticky top-0 z-50 border-b border-outline-variant/30">
+<nav class="max-w-container-max mx-auto px-6 md:px-10 flex items-center justify-between h-20">
+<div class="flex items-center gap-10">
+<span class="font-display text-headline-lg text-primary tracking-tight">Stoic Sanctuary</span>
+<div class="hidden md:flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">ASSESSMENTS</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">OUR PHILOSOPHY</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">ABOUT US</a>
+</div>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 font-label-caps text-label-caps rounded-DEFAULT scale-100 hover:bg-primary-container active:scale-95 transition-all duration-300">
+            BEGIN JOURNEY
+        </button>
+</nav>
+</header>
+<main class="botanical-bg">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-6 md:px-10 pt-stack-lg pb-stack-lg md:pt-24 md:pb-24 flex flex-col md:flex-row items-center gap-16">
+<div class="flex-1 space-y-8 text-center md:text-left animate-in fade-in slide-in-from-bottom-8 duration-1000">
+<div class="inline-block px-4 py-1 bg-primary/10 text-primary font-label-caps text-label-caps rounded-full mb-4">
+                STOIC &amp; EXISTENTIALIST GUIDANCE
+            </div>
+<h1 class="font-display text-display md:text-6xl text-primary leading-tight">
+                探索你的<br/><span class="italic text-primary/80">内在哲学版图</span>
+</h1>
+<p class="font-display text-headline-md text-on-surface-variant max-w-xl">
+                一份基于存在主义与斯多葛学派的自我反思测试。
+            </p>
+<div class="flex flex-col sm:flex-row gap-6 pt-4 justify-center md:justify-start">
+<a class="bg-primary text-on-primary px-10 py-4 font-headline-md text-headline-md rounded-DEFAULT flex items-center justify-center gap-3 transition-transform hover:translate-y-[-2px] hover:bg-primary-container" href="#module-selection">
+                    开始探索
+                    <span class="material-symbols-outlined" data-icon="arrow_downward">arrow_downward</span>
+</a>
+<div class="flex items-center gap-4 text-on-surface-variant px-2">
+<span class="material-symbols-outlined text-primary" data-icon="schedule">schedule</span>
+<span class="font-body-md text-body-md">测试时长（约 8-15 分钟）</span>
+</div>
+</div>
+</div>
+<div class="flex-1 w-full max-w-md md:max-w-none relative animate-in fade-in zoom-in duration-1000">
+<div class="relative z-10 p-4 bg-white border border-outline-variant/30 shadow-sm rotate-1">
+<img alt="Philosophy Brand Image" class="w-full aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5l6r-MYnMoTomEsa6Jc7J6zySTwesnESsOcEwNnrBztFG80Vv4RmeKGRgqG6nmjWgxH8Mio5vkqRMkl-EtfLD423lIL27J5OjYRJ9nILBb74g31pr0HnESxS3pfGBZA9JGRSgBwYHfBJFB9BLXvYpwEdO6Axeh348k_-ZYnx_Cmfxo35UFb-sIsk6BcLdzKoPJTEVOkWHvEo5fC89YPZmFDMu74It0vOzsTT8WrKc5NqCVPpEhhUg_IJ82OY4uJ4_BezH3nPFS1r_"/>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute -top-8 -right-8 w-32 h-32 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[8rem]" data-icon="eco">eco</span>
+</div>
+<div class="absolute -bottom-10 -left-10 w-full h-full border border-primary/10 -z-10 -rotate-3"></div>
+</div>
+</section>
+<!-- Meander Divider -->
+<div class="meander-border w-full opacity-50 mb-stack-lg"></div>
+<!-- Module Selection Section -->
+<section class="max-w-container-max mx-auto px-6 md:px-10 py-stack-lg" id="module-selection">
+<div class="mb-stack-lg text-center">
+<h2 class="font-display text-headline-lg text-primary mb-4">定制你的哲学诊断</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                选择你最关注的生命维度进行深入探索，或者接受一次完整的灵魂审计。
+            </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter mb-12">
+<!-- Card 1: Value Layer -->
+<label class="module-card group cursor-pointer bg-white border border-outline-variant/50 p-8 flex flex-col transition-all duration-300 hover:border-primary/50 relative">
+<input checked="" class="absolute top-4 right-4 w-5 h-5 text-primary border-outline-variant rounded focus:ring-primary" type="checkbox"/>
+<div class="mb-6">
+<span class="material-symbols-outlined text-4xl text-primary/80 mb-4 block" data-icon="balance">balance</span>
+<h3 class="font-display text-headline-md text-primary mb-2">价值层面 (Value Layer)</h3>
+<p class="text-[10px] font-label-caps text-on-surface-variant/70 mb-4 uppercase tracking-widest">核心信仰与动机</p>
+</div>
+<div class="space-y-3 flex-grow">
+<ul class="text-sm font-body-md text-on-surface-variant space-y-2">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary/40 rounded-full"></span> 道德定位</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary/40 rounded-full"></span> 意义源泉</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary/40 rounded-full"></span> 自由意志</li>
+</ul>
+</div>
+<div class="mt-8 pt-6 border-t border-outline-variant/20 flex justify-between items-center text-on-surface-variant/60 font-label-caps text-[10px]">
+<span>15 QUESTIONS</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">timer</span> 3-5 MINS</span>
+</div>
+</label>
+<!-- Card 2: Cognition Layer -->
+<label class="module-card group cursor-pointer bg-white border border-outline-variant/50 p-8 flex flex-col transition-all duration-300 hover:border-primary/50 relative">
+<input class="absolute top-4 right-4 w-5 h-5 text-primary border-outline-variant rounded focus:ring-primary" type="checkbox"/>
+<div class="mb-6">
+<span class="material-symbols-outlined text-4xl text-primary/80 mb-4 block" data-icon="psychology">psychology</span>
+<h3 class="font-display text-headline-md text-primary mb-2">认知层面 (Cognition Layer)</h3>
+<p class="text-[10px] font-label-caps text-on-surface-variant/70 mb-4 uppercase tracking-widest">逻辑与世界观</p>
+</div>
+<div class="space-y-3 flex-grow">
+<ul class="text-sm font-body-md text-on-surface-variant space-y-2">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary/40 rounded-full"></span> 理性权威</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary/40 rounded-full"></span> 认知偏见</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary/40 rounded-full"></span> 知识边界</li>
+</ul>
+</div>
+<div class="mt-8 pt-6 border-t border-outline-variant/20 flex justify-between items-center text-on-surface-variant/60 font-label-caps text-[10px]">
+<span>15 QUESTIONS</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">timer</span> 3-5 MINS</span>
+</div>
+</label>
+<!-- Card 3: Life Layer -->
+<label class="module-card group cursor-pointer bg-white border border-outline-variant/50 p-8 flex flex-col transition-all duration-300 hover:border-primary/50 relative">
+<input class="absolute top-4 right-4 w-5 h-5 text-primary border-outline-variant rounded focus:ring-primary" type="checkbox"/>
+<div class="mb-6">
+<span class="material-symbols-outlined text-4xl text-primary/80 mb-4 block" data-icon="self_care">self_care</span>
+<h3 class="font-display text-headline-md text-primary mb-2">生命层面 (Life Layer)</h3>
+<p class="text-[10px] font-label-caps text-on-surface-variant/70 mb-4 uppercase tracking-widest">苦难、死亡与韧性</p>
+</div>
+<div class="space-y-3 flex-grow">
+<ul class="text-sm font-body-md text-on-surface-variant space-y-2">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary/40 rounded-full"></span> 情绪调节</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary/40 rounded-full"></span> 命运接纳</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary/40 rounded-full"></span> 终极关怀</li>
+</ul>
+</div>
+<div class="mt-8 pt-6 border-t border-outline-variant/20 flex justify-between items-center text-on-surface-variant/60 font-label-caps text-[10px]">
+<span>15 QUESTIONS</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">timer</span> 3-5 MINS</span>
+</div>
+</label>
+<!-- Card 4: Social Layer -->
+<label class="module-card group cursor-pointer bg-white border border-outline-variant/50 p-8 flex flex-col transition-all duration-300 hover:border-primary/50 relative">
+<input class="absolute top-4 right-4 w-5 h-5 text-primary border-outline-variant rounded focus:ring-primary" type="checkbox"/>
+<div class="mb-6">
+<span class="material-symbols-outlined text-4xl text-primary/80 mb-4 block" data-icon="groups">groups</span>
+<h3 class="font-display text-headline-md text-primary mb-2">社会层面 (Social Layer)</h3>
+<p class="text-[10px] font-label-caps text-on-surface-variant/70 mb-4 uppercase tracking-widest">他者与公正</p>
+</div>
+<div class="space-y-3 flex-grow">
+<ul class="text-sm font-body-md text-on-surface-variant space-y-2">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary/40 rounded-full"></span> 公民责任</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary/40 rounded-full"></span> 他者连接</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary/40 rounded-full"></span> 契约意识</li>
+</ul>
+</div>
+<div class="mt-8 pt-6 border-t border-outline-variant/20 flex justify-between items-center text-on-surface-variant/60 font-label-caps text-[10px]">
+<span>15 QUESTIONS</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">timer</span> 3-5 MINS</span>
+</div>
+</label>
+</div>
+<div class="flex flex-col items-center gap-6">
+<button class="bg-primary text-on-primary px-16 py-4 font-display text-headline-md rounded-DEFAULT hover:bg-primary-container transition-all shadow-lg shadow-primary/10">
+                开始所选测试
+            </button>
+<button class="text-primary font-label-caps text-label-caps hover:underline flex items-center gap-2 tracking-widest">
+                做完整测试 (60题, 15分钟)
+                <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+</section>
+<!-- Academic/Philosophical Context Section -->
+<section class="bg-surface-container-low py-stack-lg border-y border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-6 md:px-10 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-display text-headline-lg text-primary mb-8 underline decoration-primary/20 decoration-2 underline-offset-8">测试概况</h2>
+<div class="space-y-8">
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-full border border-primary/20 flex items-center justify-center text-primary font-display text-xl">I</div>
+<div>
+<h4 class="font-display text-headline-md text-primary">适合人群</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">正处于人生十字路口、感到精神内耗或对生命意义产生好奇的深度思考者。</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-full border border-primary/20 flex items-center justify-center text-primary font-display text-xl">II</div>
+<div>
+<h4 class="font-display text-headline-md text-primary">测试内容</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">由哲学专家与心理学家共同开发的场景化选择题，旨在模拟复杂的道德抉择与生存困境。</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-full border border-primary/20 flex items-center justify-center text-primary font-display text-xl">III</div>
+<div>
+<h4 class="font-display text-headline-md text-primary">结果报告</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">你将获得一份详尽的个人哲学侧写报告，包含针对性的日常冥想建议与行动指南。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white p-10 border border-outline-variant/20 shadow-xl shadow-primary/5 relative">
+<div class="absolute -top-4 -right-4 w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">auto_stories</span>
+</div>
+<h3 class="font-display text-headline-lg text-primary text-center mb-8">准备好迎接觉醒了吗？</h3>
+<div class="space-y-6">
+<div class="flex justify-between border-b border-outline-variant/10 pb-2">
+<span class="text-on-surface-variant font-body-md">预估完成率</span>
+<span class="text-primary font-bold">94%</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/10 pb-2">
+<span class="text-on-surface-variant font-body-md">已探索人数</span>
+<span class="text-primary font-bold">12,840+</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/10 pb-2">
+<span class="text-on-surface-variant font-body-md">学术推荐等级</span>
+<div class="flex text-primary">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+<div class="mt-10 p-4 bg-surface-container rounded italic text-center text-sm text-on-surface-variant font-display">
+                    “未经审视的人生是不值得过的。” —— 苏格拉底
+                </div>
+</div>
+</div>
+</section>
+<!-- Disclaimer Section -->
+<section class="max-w-3xl mx-auto px-6 py-stack-lg text-center">
+<div class="p-8 border border-outline-variant bg-surface-container-low rounded-DEFAULT">
+<div class="flex justify-center mb-4 text-primary/60">
+<span class="material-symbols-outlined text-3xl" data-icon="info">info</span>
+</div>
+<h3 class="font-display text-headline-md text-primary mb-2">免责声明</h3>
+<p class="font-body-md text-sm text-on-surface-variant leading-relaxed">
+                本测试及其生成的报告基于哲学理论及一般性心理学观察。本内容旨在提供自我反思的工具与视角，并不构成、亦不可替代专业的医疗诊断、心理咨询或治疗建议。如果您正经历严重的心理困扰，请寻求持证专业医疗人员的帮助。
+            </p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container border-t border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-6 md:px-10 py-stack-md flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-center md:text-left">
+<span class="font-display text-headline-md text-primary block mb-2">Stoic Sanctuary</span>
+<p class="font-body-md text-sm text-on-surface-variant max-w-xs">
+                © 2024 Stoic Sanctuary. A digital sanctuary for contemplative wisdom.
+            </p>
+</div>
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="#">DISCLAIMER</a>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="#">PRIVACY POLICY</a>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="#">CONTACT SUPPORT</a>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary transition-colors tracking-widest" href="#">PHILOSOPHICAL ETHICS</a>
+</div>
+</div>
+</footer>
+<script>
+    // Parallax effect for botanical background
+    window.addEventListener('scroll', () => {
+        const scrolled = window.pageYOffset;
+        const botanical = document.querySelector('.botanical-bg');
+        if (botanical) {
+            botanical.style.backgroundPositionY = -(scrolled * 0.05) + 'px';
+        }
+    });
+
+    // Handle module card selection visual state
+    document.querySelectorAll('.module-card').forEach(card => {
+        const checkbox = card.querySelector('input[type="checkbox"]');
+        
+        const updateState = () => {
+            if (checkbox.checked) {
+                card.classList.add('selected');
+            } else {
+                card.classList.remove('selected');
+            }
+        };
+
+        checkbox.addEventListener('change', updateState);
+        updateState(); // Initialize
+    });
+
+    // Interactive hover states for buttons
+    document.querySelectorAll('button, .bg-primary').forEach(el => {
+        el.addEventListener('mousedown', () => {
+            el.classList.add('scale-95');
+        });
+        el.addEventListener('mouseup', () => {
+            el.classList.remove('scale-95');
+        });
+        el.addEventListener('mouseleave', () => {
+            el.classList.remove('scale-95');
+        });
+    });
+</script>
+</body></html>

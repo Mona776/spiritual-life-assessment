@@ -1,26 +1,178 @@
 @import "tailwindcss";
 
+/* v1.0 完整落地页主题（Stitch home-v1-full） */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fef9f0;
+  --foreground: #1d1c16;
+  --primary: #272e20;
+  --on-primary: #ffffff;
+  --primary-container: #3d4435;
+  --on-primary-container: #a9b19e;
+  --primary-fixed: #dee5d0;
+  --on-primary-fixed: #171d11;
+  --surface: #fef9f0;
+  --surface-container-low: #f8f3ea;
+  --surface-container: #f3ede4;
+  --surface-container-highest: #e7e2d9;
+  --surface-bright: #fef9f0;
+  --surface-container-lowest: #ffffff;
+  --on-surface: #1d1c16;
+  --on-surface-variant: #454841;
+  --outline: #767870;
+  --outline-variant: #c6c7be;
+  --secondary: #565e72;
+  --tertiary-fixed: #e5e2dd;
+  --tertiary-container: #42423f;
+  --tertiary-fixed-dim: #c9c6c2;
+  --container-max: 1280px;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-primary-fixed: var(--primary-fixed);
+  --color-on-primary-fixed: var(--on-primary-fixed);
+  --color-surface: var(--surface);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-surface-bright: var(--surface-bright);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+  --color-secondary: var(--secondary);
+  --color-tertiary-fixed: var(--tertiary-fixed);
+  --color-tertiary-container: var(--tertiary-container);
+  --color-tertiary-fixed-dim: var(--tertiary-fixed-dim);
+  --font-display: var(--font-eb-garamond), "EB Garamond", Georgia, serif;
+  --font-body: var(--font-inter), Inter, system-ui, sans-serif;
+  --spacing-stack-sm: 12px;
+  --spacing-stack-md: 32px;
+  --spacing-stack-lg: 64px;
+  --spacing-gutter: 24px;
+  --spacing-margin-mobile: 20px;
+  --spacing-margin-desktop: 80px;
+  --radius-DEFAULT: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-label-caps {
+  font-family: var(--font-body);
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  display: inline-block;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+.tension-card {
+  transition:
+    transform 0.4s cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 0.4s ease,
+    border-color 0.3s ease;
+}
+
+.tension-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px -10px rgba(39, 46, 32, 0.08);
+}
+
+.parchment-texture {
+  background-image: radial-gradient(var(--outline-variant) 0.5px, transparent 0.5px);
+  background-size: 24px 24px;
+  opacity: 0.15;
+}
+
+.editorial-divider {
+  height: 1px;
+  background: linear-gradient(90deg, var(--outline-variant) 0%, transparent 100%);
+}
+
+.mask-image-linear-fade {
+  mask-image: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
+}
+
+.botanical-bg {
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(39, 46, 32, 0.02) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(86, 94, 114, 0.02) 0%, transparent 50%);
+}
+
+.meander-border {
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='10' viewBox='0 0 40 10' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 5H5V1H15V9H25V1H35V5H40' stroke='%23767870' stroke-opacity='0.2' stroke-width='1'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  height: 10px;
+}
+
+.module-card.selected {
+  border-color: var(--primary);
+  background-color: #ffffff;
+  box-shadow:
+    0 4px 20px -2px rgba(39, 46, 32, 0.1),
+    inset 0 0 0 1px rgba(39, 46, 32, 0.04);
+}
+
+.module-card.selected::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 1.5rem;
+  right: 1.5rem;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--primary) 20%,
+    var(--primary) 80%,
+    transparent
+  );
+  opacity: 0.35;
+  border-radius: 0 0 1px 1px;
+}
+
+.spectrum-track {
+  height: 2px;
+  background: var(--outline-variant);
+  position: relative;
+}
+
+.spectrum-fill {
+  height: 100%;
+  background: var(--primary-container);
+}
+
+.spectrum-marker {
+  width: 10px;
+  height: 10px;
+  background: var(--primary-container);
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 4px var(--surface-bright);
 }

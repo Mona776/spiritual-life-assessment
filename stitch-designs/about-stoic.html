@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Stoic Sanctuary</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#42423f",
+                    "on-surface-variant": "#454841",
+                    "on-surface": "#1d1c16",
+                    "surface": "#fef9f0",
+                    "primary-fixed-dim": "#c2c9b5",
+                    "on-tertiary-container": "#b0aeaa",
+                    "primary-fixed": "#dee5d0",
+                    "outline-variant": "#c6c7be",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed-variant": "#3f4759",
+                    "primary-container": "#3d4435",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#fef9f0",
+                    "secondary-fixed": "#dae2fa",
+                    "on-primary-fixed": "#171d11",
+                    "on-tertiary-fixed": "#1c1c19",
+                    "surface-container": "#f3ede4",
+                    "secondary": "#565e72",
+                    "outline": "#767870",
+                    "on-secondary-container": "#5c6478",
+                    "on-primary-fixed-variant": "#42493a",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#ede8df",
+                    "tertiary-fixed-dim": "#c9c6c2",
+                    "on-secondary-fixed": "#131b2c",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e7e2d9",
+                    "inverse-surface": "#32302b",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-low": "#f8f3ea",
+                    "on-tertiary-fixed-variant": "#474743",
+                    "on-primary-container": "#a9b19e",
+                    "background": "#fef9f0",
+                    "on-background": "#1d1c16",
+                    "inverse-primary": "#c2c9b5",
+                    "tertiary": "#2c2c29",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed-dim": "#bec6dd",
+                    "surface-tint": "#5a6150",
+                    "primary": "#272e20",
+                    "secondary-container": "#dae2fa",
+                    "surface-dim": "#ded9d1",
+                    "tertiary-fixed": "#e5e2dd",
+                    "surface-container-highest": "#e7e2d9",
+                    "inverse-on-surface": "#f5f0e7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-sm": "12px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "stack-md": "32px",
+                    "unit": "8px",
+                    "container-max": "800px",
+                    "stack-lg": "64px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Inter"],
+                    "headline-md": ["EB Garamond"],
+                    "headline-lg": ["EB Garamond"],
+                    "headline-lg-mobile": ["EB Garamond"],
+                    "display": ["EB Garamond"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .tension-card {
+            border: 1px solid #c6c7be;
+            background-color: #f8f3ea;
+            padding: 32px;
+            transition: all 0.3s ease;
+        }
+        .tension-card:hover {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        .spectrum-track {
+            height: 4px;
+            background: #e7e2d9;
+            position: relative;
+        }
+        .spectrum-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #ded9d1 0%, #272e20 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-tertiary-container z-50">
+<nav class="flex justify-between items-center px-margin-mobile md:px-gutter py-4 max-w-container-max mx-auto transition-all duration-300 ease-in-out">
+<a class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim hover:opacity-80 transition-opacity" href="#">Stoic Sanctuary</a>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed-dim transition-opacity" href="#">Assessments</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed-dim transition-opacity" href="#">Our Philosophy</a>
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1" href="#">About Us</a>
+<button class="font-label-caps text-label-caps px-4 py-2 bg-primary text-on-primary uppercase tracking-widest hover:opacity-90 transition-opacity">Sign In</button>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-gutter pb-stack-lg">
+<!-- Hero Section -->
+<section class="mt-stack-lg text-center">
+<h1 class="font-display text-display mb-stack-sm">The Examined Life</h1>
+<p class="font-label-caps text-label-caps text-on-surface-variant tracking-[0.2em] mb-stack-md uppercase">A Sanctuary for Rational Inquiry</p>
+<div class="w-full aspect-[16/7] overflow-hidden grayscale contrast-125 mb-stack-lg">
+<img class="w-full h-full object-cover" data-alt="A high-contrast, moody landscape photograph of a solitary marble bust of a Stoic philosopher resting on a weathered stone plinth. The setting is a misty, desaturated coastal cliffside at dawn with soft, ethereal light filtering through the fog. The composition is minimalist and editorial, evoking a sense of deep intellectual solitude and timeless contemplation in a palette of warm grays and off-whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDie4UH-8yAfn59GNrijItsa_EuwaEAcKjs_Ebtr1wlPKB498c16rhJLX3O6So1U-vYz1TdJ8Hwo7DzywE_Rgyb4AeawL_YJPn-0InhBlBjbBF7ffdOdlzktUHzjLmD329ZZEHdJtY2okRCewzT5TSiE-XZEvsSKcrjrfPQddITkA7D7GRZa8TyMddTOM6GbrxxwLbF-2ezpK6AaBnecDHeoBF2fDkosvDLkPGDaNGiFLJJSjhbbf2qbSjJecsccJQ0QMZ7WswlRTGG"/>
+</div>
+</section>
+<!-- Our Mission Section -->
+<section class="mt-stack-lg grid md:grid-cols-12 gap-gutter">
+<div class="md:col-span-4">
+<h2 class="font-label-caps text-label-caps text-primary border-l-2 border-primary pl-4 py-1">OUR MISSION</h2>
+</div>
+<div class="md:col-span-8">
+<p class="font-headline-md text-headline-md leading-relaxed italic mb-stack-md">
+                    "Stoic Sanctuary" is a digital space dedicated to the pursuit of eudaimonia through the intersection of ancient Stoicism and modern Existentialist thought.
+                </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-loose">
+                    We provide tools for self-reflection and philosophical inquiry, moving beyond the superficiality of modern wellness to address the core of human resilience and moral clarity. Our goal is to revive the scholar's desk—a space where time slows down and the self is viewed through the lens of timeless reason.
+                </p>
+</div>
+</section>
+<!-- Divider -->
+<div class="w-full h-px bg-outline-variant my-stack-lg"></div>
+<!-- Methodology Section (Tension Card Layout) -->
+<section class="mt-stack-lg">
+<div class="tension-card">
+<div class="grid md:grid-cols-2 gap-stack-lg">
+<div>
+<h3 class="font-headline-lg text-headline-lg mb-stack-sm">The Methodology</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                            Our assessments are developed in collaboration with philosophers and psychologists to offer non-clinical, humanistic insights into value systems, cognition, life, and social connection.
+                        </p>
+<div class="mt-stack-md">
+<div class="spectrum-track w-full rounded-full">
+<div class="spectrum-fill w-3/4 rounded-full"></div>
+<div class="absolute right-1/4 -top-1 w-3 h-3 bg-secondary rounded-full"></div>
+</div>
+<div class="flex justify-between mt-2 font-label-caps text-[10px] text-outline">
+<span>RATIONAL RIGOR</span>
+<span>HUMANISTIC INTUITION</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col justify-center space-y-gutter">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-weight="fill">architecture</span>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary">STRUCTURED INQUIRY</h4>
+<p class="text-on-surface-variant text-sm">Frameworks built on the Enchiridion and modern cognitive theory.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-weight="fill">history_edu</span>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary">EDITORIAL INTEGRITY</h4>
+<p class="text-on-surface-variant text-sm">Every word chosen for its weight, precision, and historical resonance.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="mt-stack-lg grid md:grid-cols-12 gap-gutter">
+<div class="md:col-span-5">
+<h3 class="font-headline-lg text-headline-lg mb-gutter">Correspondence</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                    We welcome inquiries regarding our methodology or invitations for philosophical collaboration.
+                </p>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-outline">mail</span>
+<a class="font-body-md text-body-md hover:text-primary transition-colors" href="mailto:hello@stoicsanctuary.org">hello@stoicsanctuary.org</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-outline">public</span>
+<div class="flex gap-4">
+<a class="font-label-caps text-label-caps text-outline hover:text-primary" href="#">TWITTER</a>
+<a class="font-label-caps text-label-caps text-outline hover:text-primary" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-label-caps text-outline hover:text-primary" href="#">SUBSTACK</a>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 bg-surface-container-low p-gutter border border-outline-variant">
+<form class="space-y-gutter" onsubmit="event.preventDefault(); alert('Message sent to the sanctuary.');">
+<div class="grid grid-cols-2 gap-gutter">
+<div class="col-span-2 md:col-span-1">
+<label class="font-label-caps text-label-caps block mb-2">FULL NAME</label>
+<input class="w-full bg-transparent border-b border-outline focus:border-primary focus:ring-0 px-0 py-2 outline-none font-body-md transition-colors" placeholder="Aurelius" type="text"/>
+</div>
+<div class="col-span-2 md:col-span-1">
+<label class="font-label-caps text-label-caps block mb-2">EMAIL ADDRESS</label>
+<input class="w-full bg-transparent border-b border-outline focus:border-primary focus:ring-0 px-0 py-2 outline-none font-body-md transition-colors" placeholder="email@address.com" type="email"/>
+</div>
+</div>
+<div>
+<label class="font-label-caps text-label-caps block mb-2">YOUR MESSAGE</label>
+<textarea class="w-full bg-transparent border-b border-outline focus:border-primary focus:ring-0 px-0 py-2 outline-none font-body-md transition-colors resize-none" placeholder="What weighs upon your reason?" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-caps text-label-caps py-4 uppercase tracking-[0.2em] hover:opacity-90 transition-opacity" type="submit">Submit Inquiry</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-stack-lg bg-surface-container dark:bg-tertiary-container border-t border-outline-variant dark:border-tertiary-container">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-gutter py-stack-md max-w-container-max mx-auto gap-stack-sm">
+<div class="text-center md:text-left">
+<h4 class="font-headline-md text-headline-md text-on-surface dark:text-on-tertiary-fixed mb-1">Stoic Sanctuary</h4>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container opacity-90 hover:opacity-100 transition-all">© 2024 Stoic Sanctuary. Meditations on the Self.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-gutter">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Contact Support</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Intellectual Property</a>
+</div>
+</div>
+</footer>
+<script>
+        // Subtle hover interaction for the hero image
+        const heroImg = document.querySelector('img');
+        if(heroImg) {
+            heroImg.addEventListener('mousemove', (e) => {
+                const { left, top, width, height } = heroImg.getBoundingClientRect();
+                const x = (e.clientX - left) / width - 0.5;
+                const y = (e.clientY - top) / height - 0.5;
+                heroImg.style.transform = `scale(1.05) translate(${x * 10}px, ${y * 10}px)`;
+            });
+            heroImg.addEventListener('mouseleave', () => {
+                heroImg.style.transform = `scale(1) translate(0, 0)`;
+            });
+            heroImg.style.transition = 'transform 0.5s cubic-bezier(0.2, 0, 0.2, 1)';
+        }
+    </script>
+</body></html>

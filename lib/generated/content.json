@@ -1,0 +1,3133 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-05-25T10:11:24.204Z",
+  "brand": {
+    "siteName": "望江哲学疗愈",
+    "assessmentName": "精神生活质量检测",
+    "assessmentTagline": "一份关于价值、认知、生命与社会关系的自我理解工具"
+  },
+  "layerOrder": [
+    "value",
+    "cognition",
+    "life",
+    "social"
+  ],
+  "layers": [
+    {
+      "layer": "value",
+      "title": "价值层面",
+      "subtitle": "我如何判断什么值得、什么正确、什么是好生活？",
+      "description": "探索你在道德直觉、财富观念与审美价值上的当前倾向，看见什么在牵引你的选择。",
+      "estimatedMinutes": 8,
+      "dimensions": [
+        "moral_intuition",
+        "wealth_view",
+        "aesthetic_value"
+      ],
+      "summary": "这一层面反映你如何判断值得、正确与好生活——原则、财富观与审美如何共同塑造你的价值坐标。",
+      "portraitSuffix": "价值寻找者"
+    },
+    {
+      "layer": "cognition",
+      "title": "认知层面",
+      "subtitle": "我如何理解世界、处理信息、做决定？",
+      "description": "探索你在认知整合、学习意愿与知识结构上的当前倾向，看见思考如何影响你的生活。",
+      "estimatedMinutes": 8,
+      "dimensions": [
+        "cognitive_integration",
+        "learning_willingness",
+        "knowledge_structure"
+      ],
+      "summary": "这一层面反映你如何理解世界与做决定——思考是否整合、学习是否由内驱动、信息是否为你所用。",
+      "portraitSuffix": "秩序寻找者"
+    },
+    {
+      "layer": "life",
+      "title": "生命层面",
+      "subtitle": "我是否感到自己真实地活着？",
+      "description": "探索你在创造力、意义感与自我认同上的当前倾向，看见生命感正在何处流动或受阻。",
+      "estimatedMinutes": 8,
+      "dimensions": [
+        "creativity",
+        "meaning",
+        "self_identity"
+      ],
+      "summary": "这一层面反映你是否感到真实地活着——创造、意义与自我认同如何支撑你的生命感。",
+      "portraitSuffix": "意义追问者"
+    },
+    {
+      "layer": "social",
+      "title": "社会层面",
+      "subtitle": "我如何处理关系、责任、边界和爱？",
+      "description": "探索你在关系建构、责任意识与爱的能力上的当前倾向，看见连接与边界如何共存。",
+      "estimatedMinutes": 8,
+      "dimensions": [
+        "relationship_building",
+        "responsibility",
+        "love_capacity"
+      ],
+      "summary": "这一层面反映你如何处理关系与责任——边界、承担与爱的能力如何影响你的连接方式。",
+      "portraitSuffix": "边界整理者"
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "moral_intuition",
+      "label": "道德直觉",
+      "layer": "value",
+      "leftLabel": "现实适应",
+      "rightLabel": "原则清晰",
+      "highTrait": "原则敏感",
+      "lowTrait": "原则模糊",
+      "interpretations": {
+        "strong": "你对原则、公平和自我一致性高度敏感，内在准则清晰而稳定。",
+        "clear": "你对原则、公平和自我一致性较敏感，不容易完全接受「现实就是这样」的解释。",
+        "moderate": "你有时会在原则与现实之间摇摆，尚未形成稳定的内在准则。",
+        "blocked": "你更倾向于接受现实的复杂性，原则感有时被搁置或模糊。",
+        "severely_blocked": "对错与原则在你生活中较少成为决策依据，更多随情境调整。"
+      }
+    },
+    {
+      "key": "wealth_view",
+      "label": "财富观念",
+      "layer": "value",
+      "leftLabel": "外部证明",
+      "rightLabel": "价值清楚",
+      "highTrait": "价值清楚",
+      "lowTrait": "外部证明强",
+      "interpretations": {
+        "strong": "你能清晰区分金钱、工作与自我价值，不被收入单一定义。",
+        "clear": "你大致能分清赚钱的目的与自我价值，较少被外部证明牵引。",
+        "moderate": "你有时清楚自己看重什么，有时仍会用收入或成就衡量自己。",
+        "blocked": "收入与成就仍较多地定义你的自我价值感。",
+        "severely_blocked": "你较难区分金钱、成功与真正的自我价值，外部证明感较强。"
+      }
+    },
+    {
+      "key": "aesthetic_value",
+      "label": "审美价值",
+      "layer": "value",
+      "leftLabel": "功能生活",
+      "rightLabel": "质感生活",
+      "highTrait": "质感敏锐",
+      "lowTrait": "质感稀薄",
+      "interpretations": {
+        "strong": "你仍能敏锐感受生活中的美、闲暇与非功利价值，生活有质地。",
+        "clear": "你仍会在忙碌中保留对美好与质感的感受，知道什么让生活值得。",
+        "moderate": "你偶尔能感受生活质感，但常被功利任务挤占。",
+        "blocked": "生活中的美感与闲暇感较少进入你的日常觉察。",
+        "severely_blocked": "生活较多停留在功能与任务层面，质感与美感感受稀薄。"
+      }
+    },
+    {
+      "key": "cognitive_integration",
+      "label": "认知整合",
+      "layer": "cognition",
+      "leftLabel": "思维缠绕",
+      "rightLabel": "认知整合",
+      "highTrait": "整合清晰",
+      "lowTrait": "思维缠绕",
+      "interpretations": {
+        "strong": "你能在分析与直觉之间找到平衡，较少被反复思考困住。",
+        "clear": "你大致能整合复杂信息，知道何时该停下来行动。",
+        "moderate": "你有时能整合思考，有时仍被「想太多」消耗。",
+        "blocked": "反复思考与过度分析较多地消耗你的精力。",
+        "severely_blocked": "你常被想不通的事困住，知道与做到之间落差明显。"
+      }
+    },
+    {
+      "key": "learning_willingness",
+      "label": "学习意愿",
+      "layer": "cognition",
+      "leftLabel": "成长焦虑",
+      "rightLabel": "内在成长",
+      "highTrait": "内在成长",
+      "lowTrait": "成长焦虑",
+      "interpretations": {
+        "strong": "你的学习动力主要来自真实的成长兴趣，而非怕被落下。",
+        "clear": "你较多地为真正想成长而学习，能区分道理与生活。",
+        "moderate": "你的学习动力混合了内在兴趣与外部焦虑。",
+        "blocked": "成长焦虑较多地驱动你的学习，内在动力不足。",
+        "severely_blocked": "你学了很多，但仍感到焦虑，难以把成长转化为生活。"
+      }
+    },
+    {
+      "key": "knowledge_structure",
+      "label": "知识结构",
+      "layer": "cognition",
+      "leftLabel": "信息投喂",
+      "rightLabel": "主动建构",
+      "highTrait": "主动建构",
+      "lowTrait": "信息过载",
+      "interpretations": {
+        "strong": "你有主动筛选信息与建构认知框架的能力，信息为你所用。",
+        "clear": "你较多地主动选择信息来源，有自己的判断标准。",
+        "moderate": "你有时主动建构认知，有时仍被信息流牵着走。",
+        "blocked": "碎片化信息较多地影响你，难以形成稳定认知秩序。",
+        "severely_blocked": "信息越多你越焦虑，缺乏可靠的认知框架。"
+      }
+    },
+    {
+      "key": "creativity",
+      "label": "创造力",
+      "layer": "life",
+      "leftLabel": "重复执行",
+      "rightLabel": "自我表达",
+      "highTrait": "自我表达",
+      "lowTrait": "重复感强",
+      "interpretations": {
+        "strong": "你在生活中仍有创造、表达和不可替代感，过程本身让你投入。",
+        "clear": "你仍能找到带有自己痕迹的表达，不只为结果而活。",
+        "moderate": "你偶尔有创造与表达，但日常重复感仍较强。",
+        "blocked": "重复执行较多地占据你的生活，自我表达出口不足。",
+        "severely_blocked": "你感到每天像在重复昨天，难以说出属于自己的东西。"
+      }
+    },
+    {
+      "key": "meaning",
+      "label": "意义感",
+      "layer": "life",
+      "leftLabel": "生存惯性",
+      "rightLabel": "意义清晰",
+      "highTrait": "意义清晰",
+      "lowTrait": "意义模糊",
+      "interpretations": {
+        "strong": "你能感到当下的事有意义，并能说清楚意义在哪里。",
+        "clear": "你大致能连接当下行动与生命意义，方向感相对稳定。",
+        "moderate": "你有时感到有意义，有时仍被惯性与证明驱动。",
+        "blocked": "意义感时常模糊，较多按惯性或他人期待生活。",
+        "severely_blocked": "你较多感到生存惯性，难以稳定回答「为什么活着」。"
+      }
+    },
+    {
+      "key": "self_identity",
+      "label": "自我认同",
+      "layer": "life",
+      "leftLabel": "角色定义",
+      "rightLabel": "自我定义",
+      "highTrait": "自我清晰",
+      "lowTrait": "角色束缚",
+      "interpretations": {
+        "strong": "你能在角色之外知道自己是谁、要什么，自我感稳定。",
+        "clear": "你较多地按自己的意愿生活，而非仅活成别人期待的样子。",
+        "moderate": "你有时清楚自我，有时仍被角色与社会期待定义。",
+        "blocked": "你较多地活成别人期待的样子，自我边界不够清晰。",
+        "severely_blocked": "抛开职位与身份，你较难稳定地知道自己是谁、要什么。"
+      }
+    },
+    {
+      "key": "relationship_building",
+      "label": "关系建构",
+      "layer": "social",
+      "leftLabel": "边界模糊",
+      "rightLabel": "边界清晰",
+      "highTrait": "边界清晰",
+      "lowTrait": "边界模糊",
+      "interpretations": {
+        "strong": "你能建立真实、有边界的关系，较少被消耗性连接拖垮。",
+        "clear": "你大致知道自己的关系位置与边界，能拒绝过度索取。",
+        "moderate": "你有时能守住边界，有时仍不好意思拒绝或感到被掏空。",
+        "blocked": "关系中的边界较难守住，消耗感时常出现。",
+        "severely_blocked": "你较难在关系中保持清晰边界，常感到被关系掏空。"
+      }
+    },
+    {
+      "key": "responsibility",
+      "label": "责任意识",
+      "layer": "social",
+      "leftLabel": "责任困住",
+      "rightLabel": "自愿承担",
+      "highTrait": "自愿承担",
+      "lowTrait": "责任困住",
+      "interpretations": {
+        "strong": "你的责任感与自愿、价值相连，能区分真心承担与被迫付出。",
+        "clear": "你较多地自愿承担重要责任，较少感到完全为别人活着。",
+        "moderate": "你的责任感混合了自愿与压力，有时仍感到忙不完。",
+        "blocked": "你较多感到被责任困住，休息总被「忙完这些」推迟。",
+        "severely_blocked": "责任感强烈但多与压力相连，难以感到为自己而活。"
+      }
+    },
+    {
+      "key": "love_capacity",
+      "label": "爱的能力",
+      "layer": "social",
+      "leftLabel": "情感压抑",
+      "rightLabel": "情感流动",
+      "highTrait": "情感流动",
+      "lowTrait": "情感压抑",
+      "interpretations": {
+        "strong": "你能表达与接受爱，能处理关系裂痕，情感流动较顺畅。",
+        "clear": "你仍能表达在乎、面对裂痕，能区分被爱与被需要。",
+        "moderate": "你有时能表达情感，有时仍说不出口或倾向逃避。",
+        "blocked": "情感表达与修复较多受阻，在乎却难以说出口。",
+        "severely_blocked": "情感压抑较多，难以表达、修复或面对关系中的失去。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "index": 1,
+      "layer": "value",
+      "dimension": "moral_intuition",
+      "text": "做了违背自己原则的事，我会反复回想。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q2",
+      "index": 2,
+      "layer": "value",
+      "dimension": "moral_intuition",
+      "text": "看到别人通过不正当方式获得好处，我内心会明显不舒服。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q3",
+      "index": 3,
+      "layer": "value",
+      "dimension": "moral_intuition",
+      "text": "我觉得很多事情没有必要分得太清楚，对错并不重要。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q4",
+      "index": 4,
+      "layer": "value",
+      "dimension": "moral_intuition",
+      "text": "即使现实复杂，我仍然相信有些事是不能轻易妥协的。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q5",
+      "index": 5,
+      "layer": "value",
+      "dimension": "moral_intuition",
+      "text": "做了正确但吃亏的事，我通常不会后悔。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q6",
+      "index": 6,
+      "layer": "value",
+      "dimension": "wealth_view",
+      "text": "我很清楚自己努力赚钱最终是为了什么。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q7",
+      "index": 7,
+      "layer": "value",
+      "dimension": "wealth_view",
+      "text": "如果不上班或没有收入增长，我会很难证明自己的价值。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q8",
+      "index": 8,
+      "layer": "value",
+      "dimension": "wealth_view",
+      "text": "我认为钱可以解决大部分人生问题。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q9",
+      "index": 9,
+      "layer": "value",
+      "dimension": "wealth_view",
+      "text": "在收入和热爱发生冲突时，我至少知道自己真正看重什么。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q10",
+      "index": 10,
+      "layer": "value",
+      "dimension": "wealth_view",
+      "text": "即使赚得更多，我也未必会感到更快乐。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q11",
+      "index": 11,
+      "layer": "value",
+      "dimension": "aesthetic_value",
+      "text": "最近一次让我觉得「这就是我想要的生活」的时刻，我记得很清楚。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q12",
+      "index": 12,
+      "layer": "value",
+      "dimension": "aesthetic_value",
+      "text": "除了赚钱、学习和完成任务，我仍然会真正享受一些事情。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q13",
+      "index": 13,
+      "layer": "value",
+      "dimension": "aesthetic_value",
+      "text": "如果有半年时间不做任何「有用」的事，我知道自己想怎么生活。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q14",
+      "index": 14,
+      "layer": "value",
+      "dimension": "aesthetic_value",
+      "text": "我觉得自己现在的生活是有质感的。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q15",
+      "index": 15,
+      "layer": "value",
+      "dimension": "aesthetic_value",
+      "text": "我已经很久没有因为一件无用但美好的事感到满足。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q16",
+      "index": 16,
+      "layer": "cognition",
+      "dimension": "cognitive_integration",
+      "text": "遇到想不通的事，我会一直想，直到非常疲惫。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q17",
+      "index": 17,
+      "layer": "cognition",
+      "dimension": "cognitive_integration",
+      "text": "别人的一句话，有时会让我长时间陷入反复思考。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q18",
+      "index": 18,
+      "layer": "cognition",
+      "dimension": "cognitive_integration",
+      "text": "做决定时，我能在分析和直觉之间找到平衡。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q19",
+      "index": 19,
+      "layer": "cognition",
+      "dimension": "cognitive_integration",
+      "text": "别人说我「想太多」，我通常承认但很难停下来。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q20",
+      "index": 20,
+      "layer": "cognition",
+      "dimension": "cognitive_integration",
+      "text": "我比较清楚自己「知道但做不到」的原因是什么。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q21",
+      "index": 21,
+      "layer": "cognition",
+      "dimension": "learning_willingness",
+      "text": "现在让我焦虑的事，和几年前本质上还是同一类。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q22",
+      "index": 22,
+      "layer": "cognition",
+      "dimension": "learning_willingness",
+      "text": "我学了很多东西，但仍然觉得没有真正过好自己的生活。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q23",
+      "index": 23,
+      "layer": "cognition",
+      "dimension": "learning_willingness",
+      "text": "如果不为了升职、赚钱或竞争，我不确定自己还想学什么。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q24",
+      "index": 24,
+      "layer": "cognition",
+      "dimension": "learning_willingness",
+      "text": "我现在学习的动力，更多来自真正想成长，而不是怕被落下。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q25",
+      "index": 25,
+      "layer": "cognition",
+      "dimension": "learning_willingness",
+      "text": "我能区分「懂很多道理」和「真正把生活过好」。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q26",
+      "index": 26,
+      "layer": "cognition",
+      "dimension": "knowledge_structure",
+      "text": "我意识到算法推荐的内容正在影响我的兴趣和判断。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q27",
+      "index": 27,
+      "layer": "cognition",
+      "dimension": "knowledge_structure",
+      "text": "我现在获取信息的方式主要是主动选择，而不是被动刷到。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q28",
+      "index": 28,
+      "layer": "cognition",
+      "dimension": "knowledge_structure",
+      "text": "我有自己的判断标准，用来评估一个观点是否可靠。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q29",
+      "index": 29,
+      "layer": "cognition",
+      "dimension": "knowledge_structure",
+      "text": "信息越多，我反而越焦虑，而不是越清晰。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q30",
+      "index": 30,
+      "layer": "cognition",
+      "dimension": "knowledge_structure",
+      "text": "碎片化学习让我觉得自己懂很多，但实际很难形成体系。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q31",
+      "index": 31,
+      "layer": "life",
+      "dimension": "creativity",
+      "text": "现在很多事情换个人来做，结果似乎也不会有什么不同。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q32",
+      "index": 32,
+      "layer": "life",
+      "dimension": "creativity",
+      "text": "有一件事，我做起来不是为了结果，而是因为过程本身让我投入。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q33",
+      "index": 33,
+      "layer": "life",
+      "dimension": "creativity",
+      "text": "我觉得每天都在重复昨天，很少有新鲜感。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q34",
+      "index": 34,
+      "layer": "life",
+      "dimension": "creativity",
+      "text": "如果人生只剩赚钱和完成任务，我会觉得难以接受。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q35",
+      "index": 35,
+      "layer": "life",
+      "dimension": "creativity",
+      "text": "我能说出至少一样「带有我自己痕迹」的东西。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q36",
+      "index": 36,
+      "layer": "life",
+      "dimension": "meaning",
+      "text": "如果生命只剩一年，我会立刻停止很多现在正在做的事。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q37",
+      "index": 37,
+      "layer": "life",
+      "dimension": "meaning",
+      "text": "我有过「活着没什么意思」的时刻。",
+      "reverse": true,
+      "safetyFlag": true
+    },
+    {
+      "id": "q38",
+      "index": 38,
+      "layer": "life",
+      "dimension": "meaning",
+      "text": "我觉得自己现在做的事是有意义的，也能说清楚意义在哪里。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q39",
+      "index": 39,
+      "layer": "life",
+      "dimension": "meaning",
+      "text": "如果不需要向任何人证明自己，我会不知道该做什么。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q40",
+      "index": 40,
+      "layer": "life",
+      "dimension": "meaning",
+      "text": "我经常问自己「为什么活着」，但很难得到稳定答案。",
+      "reverse": true,
+      "safetyFlag": true
+    },
+    {
+      "id": "q41",
+      "index": 41,
+      "layer": "life",
+      "dimension": "self_identity",
+      "text": "抛开职位、身份、家庭角色，我仍然知道自己是谁。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q42",
+      "index": 42,
+      "layer": "life",
+      "dimension": "self_identity",
+      "text": "我知道自己真正想要什么，而不只是社会觉得我该要什么。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q43",
+      "index": 43,
+      "layer": "life",
+      "dimension": "self_identity",
+      "text": "我大部分时候是在活成别人期待的样子。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q44",
+      "index": 44,
+      "layer": "life",
+      "dimension": "self_identity",
+      "text": "我理想中「最好的自己」和现在的我之间，并不是完全断裂的。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q45",
+      "index": 45,
+      "layer": "life",
+      "dimension": "self_identity",
+      "text": "在重要关系里，我比较清楚自己是谁、要什么、不能接受什么。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q46",
+      "index": 46,
+      "layer": "social",
+      "dimension": "relationship_building",
+      "text": "认识的人越来越多，但能说心里话的人越来越少。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q47",
+      "index": 47,
+      "layer": "social",
+      "dimension": "relationship_building",
+      "text": "和某些人相处后，我会有被掏空的感觉。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q48",
+      "index": 48,
+      "layer": "social",
+      "dimension": "relationship_building",
+      "text": "我常常不好意思拒绝别人的请求。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q49",
+      "index": 49,
+      "layer": "social",
+      "dimension": "relationship_building",
+      "text": "别人眼中的我，和我自己眼中的我，大体上是同一个人。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q50",
+      "index": 50,
+      "layer": "social",
+      "dimension": "relationship_building",
+      "text": "在关系里，我知道自己的位置和边界。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q51",
+      "index": 51,
+      "layer": "social",
+      "dimension": "responsibility",
+      "text": "我有一种「在为别人活着」的感觉。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q52",
+      "index": 52,
+      "layer": "social",
+      "dimension": "responsibility",
+      "text": "如果可以放下一个责任，我很确定是哪一个。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q53",
+      "index": 53,
+      "layer": "social",
+      "dimension": "responsibility",
+      "text": "我为家庭、工作或重要关系付出很多，但其中有些是我真心愿意承担的。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q54",
+      "index": 54,
+      "layer": "social",
+      "dimension": "responsibility",
+      "text": "我常说「等我忙完这些就休息」，但这些事情好像永远忙不完。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q55",
+      "index": 55,
+      "layer": "social",
+      "dimension": "responsibility",
+      "text": "我有被某些责任困住、走不出来的感觉。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q56",
+      "index": 56,
+      "layer": "social",
+      "dimension": "love_capacity",
+      "text": "我最近曾经对重要的人表达过「我在乎你」或类似意思。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q57",
+      "index": 57,
+      "layer": "social",
+      "dimension": "love_capacity",
+      "text": "明明很在乎一个人，但我常常说不出口。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q58",
+      "index": 58,
+      "layer": "social",
+      "dimension": "love_capacity",
+      "text": "关系出现裂痕时，我更倾向于处理，而不是逃避。",
+      "reverse": false,
+      "safetyFlag": false
+    },
+    {
+      "id": "q59",
+      "index": 59,
+      "layer": "social",
+      "dimension": "love_capacity",
+      "text": "如果最在意的人突然离开，我完全无法想象自己如何面对。",
+      "reverse": true,
+      "safetyFlag": false
+    },
+    {
+      "id": "q60",
+      "index": 60,
+      "layer": "social",
+      "dimension": "love_capacity",
+      "text": "我比较清楚「被爱」和「被需要」对我来说有什么不同。",
+      "reverse": false,
+      "safetyFlag": false
+    }
+  ],
+  "layerPortraits": [
+    {
+      "id": "value_principled_guardian",
+      "layer": "value",
+      "title": "原则敏感的价值守护者",
+      "shortSummary": "你对原则、公平和自我一致性较敏感，财富观念与审美价值暂未呈现明显受阻。",
+      "longSummary": "你在价值判断上仍保有较清晰的原则感，外部证明与生活质感尚未明显压缩你的价值坐标。",
+      "imageKey": "value_principled_guardian",
+      "imagePrompt": "A quiet editorial illustration of a person beside a simple stone marker, warm beige palette, minimal, contemplative, no text, 4:3",
+      "primaryTension": "原则感仍在，价值坐标相对稳定。",
+      "resourceDescription": "道德直觉是你当前价值层面的主要资源。",
+      "blockedDescription": "财富观念与审美价值暂未明显承压。",
+      "philosophyLens": [
+        "康德：道德律令需要在关系中落实，而不只停留在内心自责。"
+      ],
+      "practices": [
+        "当面临选择时，先问：如果没有人知道我的决定，我仍会这样选吗？",
+        "记录一次让你觉得「这就是我想要的生活」的时刻。"
+      ]
+    },
+    {
+      "id": "value_external_proof_seeker",
+      "layer": "value",
+      "title": "外部证明中的价值寻找者",
+      "shortSummary": "收入、成就或工作状态正在较多牵引你的价值感，你仍在辨认什么才真正值得。",
+      "longSummary": "财富观念维度显示外部证明仍较多定义你的价值感，内在「什么值得」的判断需要被重新听见。",
+      "imageKey": "value_external_proof_seeker",
+      "imagePrompt": "A minimal illustration between a coin-shaped light and a small plant, muted gold and gray, no text, 4:3",
+      "primaryTension": "外部证明仍在牵引价值感，内在标准需要被重新辨认。",
+      "resourceDescription": "你仍在追问什么值得，说明价值觉察并未关闭。",
+      "blockedDescription": "财富观念维度承压，外部结果较多定义价值。",
+      "philosophyLens": [
+        "韦伯：工具理性压过价值理性时，人会被收入与职位反复牵引。"
+      ],
+      "practices": [
+        "在收入与热爱冲突时，写下你真正看重的是什么。",
+        "列出三项只为竞争而做的选择，尝试停掉其中一项一周。"
+      ]
+    },
+    {
+      "id": "value_aesthetic_thinning",
+      "layer": "value",
+      "title": "质感变薄的好生活寻找者",
+      "shortSummary": "生活中的美感、闲暇和非功利感受正在被压缩，你仍在寻找好生活的质地。",
+      "longSummary": "审美价值维度显示质感、闲暇与非功利感受相对稀薄，好生活的想象有时被现实挤到边缘。",
+      "imageKey": "value_aesthetic_thinning",
+      "imagePrompt": "A serene illustration by a window with a ceramic cup, muted cream tones, no text, 4:3",
+      "primaryTension": "生活质感变薄，好生活的想象需要被重新展开。",
+      "resourceDescription": "对「好生活」的渴望仍在，这是重新展开质感的起点。",
+      "blockedDescription": "审美价值维度承压，美感与闲暇感受不足。",
+      "philosophyLens": [
+        "亚里士多德：好生活不仅是快乐，而是按德性去活——质感是德性在日常中的可见形式。"
+      ],
+      "practices": [
+        "选一天，刻意留出 30 分钟做一件「无用但美好」的事。",
+        "记录一次让你觉得「这就是我想要的生活」的时刻。"
+      ]
+    },
+    {
+      "id": "value_coordinate_rebuilder",
+      "layer": "value",
+      "title": "正在重建价值坐标的人",
+      "shortSummary": "你可能正在重新整理什么是值得、什么是重要、什么是好生活。",
+      "longSummary": "价值层面多个维度同时承压，或尚未形成明显高维资源，你正处在重新辨认价值坐标的阶段。",
+      "imageKey": "value_coordinate_rebuilder",
+      "imagePrompt": "A person looking at a hand-drawn map under soft light, muted sand palette, no text, 4:3",
+      "primaryTension": "价值坐标尚在重建，什么值得、什么正确仍在被重新辨认。",
+      "resourceDescription": "调整期的觉察本身，是重建价值坐标的开始。",
+      "blockedDescription": "多个价值维度同时承压，或缺乏明显高维资源。",
+      "philosophyLens": [
+        "马克斯·韦伯：价值理性与工具理性的拉扯，往往出现在坐标重建期。"
+      ],
+      "practices": [
+        "写下三条你真心认同的价值，以及三条你正在怀疑的价值。",
+        "选一天，只做一件与收入无关、但让你感到「值得」的小事。"
+      ]
+    },
+    {
+      "id": "cognition_clear_thinker",
+      "layer": "cognition",
+      "title": "有判断框架的清醒思考者",
+      "shortSummary": "你较能筛选信息，也能在复杂问题中形成判断，认知秩序相对稳定。",
+      "longSummary": "认知整合与知识结构均较清晰，你具备较好的信息筛选与判断框架。",
+      "imageKey": "cognition_clear_thinker",
+      "imagePrompt": "A calm figure with ordered papers, muted blue gray, minimal, no text, 4:3",
+      "primaryTension": "认知秩序较稳定，思考能转化为判断框架。",
+      "resourceDescription": "认知整合与知识结构是主要资源。",
+      "blockedDescription": "认知层面暂未呈现明显单一受阻。",
+      "philosophyLens": [
+        "康德：敢于求知，意味着用理性为自己立法。"
+      ],
+      "practices": [
+        "每天固定 15 分钟主动阅读——只读你主动选择的内容。",
+        "用一句话总结：这周我真正学到了什么。"
+      ]
+    },
+    {
+      "id": "cognition_order_seeker",
+      "layer": "cognition",
+      "title": "信息过载中的秩序寻找者",
+      "shortSummary": "信息很多，但认知秩序尚未稳定形成，你正在寻找整理与判断的框架。",
+      "longSummary": "知识结构偏低、认知整合不足，接触了很多信息，却难以形成稳定判断秩序。",
+      "imageKey": "cognition_order_seeker",
+      "imagePrompt": "Floating paper fragments like a constellation, muted blue ivory, no text, 4:3",
+      "primaryTension": "信息很多，认知秩序尚未稳定形成。",
+      "resourceDescription": "对信息的警觉与整理渴望仍在。",
+      "blockedDescription": "知识结构、认知整合均承压。",
+      "philosophyLens": [
+        "康德：用理性为自己立法，而非被动接受信息投喂。"
+      ],
+      "practices": [
+        "每天固定 15 分钟主动阅读。",
+        "写下「我现在能做的一件最小行动」，然后去做。"
+      ]
+    },
+    {
+      "id": "cognition_overthinking_blocked",
+      "layer": "cognition",
+      "title": "理性过载的行动受阻者",
+      "shortSummary": "你习惯理解问题，但思考容易停在反复推演中，行动出口相对不足。",
+      "longSummary": "认知整合偏低，学习或知识结构未形成稳定支撑，理解多、转化少。",
+      "imageKey": "cognition_overthinking_blocked",
+      "imagePrompt": "A person at a desk with a small door of light, warm gray, no text, 4:3",
+      "primaryTension": "理解很多，但思考难以转化成行动与改变。",
+      "resourceDescription": "认知敏感与反思能力仍是资源。",
+      "blockedDescription": "认知整合偏低，行动出口不足。",
+      "philosophyLens": [
+        "海德格尔：有时停下来行动，比继续分析更能找回自己。"
+      ],
+      "practices": [
+        "写下一件「知道但做不到」的事，并列出最小外部条件。",
+        "完成一件只需 20 分钟、能带来新反馈的小行动。"
+      ]
+    },
+    {
+      "id": "cognition_anxious_learner",
+      "layer": "cognition",
+      "title": "成长焦虑中的知识囤积者",
+      "shortSummary": "学习更多来自焦虑和追赶，尚未真正转化为稳定的生活秩序。",
+      "longSummary": "学习意愿与知识结构均偏低，积累了很多内容，却难以内化与整合。",
+      "imageKey": "cognition_anxious_learner",
+      "imagePrompt": "Books turning into small birds, sage green beige, no text, 4:3",
+      "primaryTension": "一直在学习，但学习来自焦虑而非内在生长。",
+      "resourceDescription": "学习意愿与成长渴望仍在。",
+      "blockedDescription": "学习意愿、知识结构均承压。",
+      "philosophyLens": [
+        "尼采：若学习只为追赶，自我仍会被焦虑定义。"
+      ],
+      "practices": [
+        "每周用一句话总结：这周我真正学到了什么。",
+        "列出三项只为竞争而学的习惯，尝试停掉其中一项一周。"
+      ]
+    },
+    {
+      "id": "life_practitioner",
+      "layer": "life",
+      "title": "有自我表达能力的生命实践者",
+      "shortSummary": "你仍能在生活中保有表达、热情和自我痕迹，生命感有一定流动。",
+      "longSummary": "创造力较高，意义感或自我认同至少一项清晰，生活仍留有自我表达空间。",
+      "imageKey": "life_practitioner",
+      "imagePrompt": "A person with a small flame in open hands, earth tones, no text, 4:3",
+      "primaryTension": "生命感仍在流动，表达与热情尚未被完全压缩。",
+      "resourceDescription": "创造力、意义或自我认同是主要资源。",
+      "blockedDescription": "生命层面暂未呈现明显双重受阻。",
+      "philosophyLens": [
+        "尼采：成为你自己——在行动中辨认真正的你。"
+      ],
+      "practices": [
+        "列出一样带有你个人痕迹的事物，本周增加一点。",
+        "用 10 分钟写下：如果生命只剩一年，我会立刻开始什么。"
+      ]
+    },
+    {
+      "id": "life_meaning_seeker",
+      "layer": "life",
+      "title": "意义追问中的方向寻找者",
+      "shortSummary": "你正在追问生活为何值得，但稳定答案尚未形成。",
+      "longSummary": "意义感维度承压，方向感不稳定，但追问本身说明你在意生命方向。",
+      "imageKey": "life_meaning_seeker",
+      "imagePrompt": "A thin stream of water in a dry field, earth tones pale blue, no text, 4:3",
+      "primaryTension": "意义感尚未稳定，方向仍在寻找中。",
+      "resourceDescription": "意义追问本身是重要的精神资源。",
+      "blockedDescription": "意义感维度承压。",
+      "philosophyLens": [
+        "加缪：意义来自你如何承担此刻的生活。"
+      ],
+      "practices": [
+        "用 10 分钟写下：如果生命只剩一年，我会立刻停止什么、开始什么。",
+        "在独处时问自己：抛开所有角色，此刻的我是谁？"
+      ]
+    },
+    {
+      "id": "life_repetitive_self_searcher",
+      "layer": "life",
+      "title": "重复生活中的自我寻找者",
+      "shortSummary": "重复感与角色感正在压缩你的自我表达，你在寻找「我」的痕迹。",
+      "longSummary": "创造力与自我认同均偏低，日常重复感较强，自我定义易被角色覆盖。",
+      "imageKey": "life_repetitive_self_searcher",
+      "imagePrompt": "A corridor of doorways one softly lit, beige gray, no text, 4:3",
+      "primaryTension": "重复感与角色感正在压缩自我表达。",
+      "resourceDescription": "对重复的觉察是改变的起点。",
+      "blockedDescription": "创造力、自我认同均承压。",
+      "philosophyLens": [
+        "尼采：在重复中辨认哪些属于角色，哪些属于真正的你。"
+      ],
+      "practices": [
+        "在独处时问自己：抛开所有角色，此刻的我是谁？",
+        "列出一样带有你个人痕迹的事物，每周增加一点。"
+      ]
+    },
+    {
+      "id": "life_vitality_blocked",
+      "layer": "life",
+      "title": "生命流动受阻的意义追问者",
+      "shortSummary": "日常生活的热情、创造和意义连接都处在受阻状态。",
+      "longSummary": "创造力与意义感均偏低，生命流动感不足，意义追问与日常热情脱节。",
+      "imageKey": "life_vitality_blocked",
+      "imagePrompt": "A dry field with one thin stream beginning, earth tones, no text, 4:3",
+      "primaryTension": "热情、创造与意义连接同时受阻。",
+      "resourceDescription": "意义追问说明你在意生命方向。",
+      "blockedDescription": "创造力、意义感均承压。",
+      "philosophyLens": [
+        "加缪：意义未必来自宏大答案，而来自承担此刻的生活。"
+      ],
+      "practices": [
+        "用 10 分钟写下：如果生命只剩一年，我会立刻开始什么。",
+        "本周完成一件只需 20 分钟、能带来新的生命反馈的小行动。"
+      ]
+    },
+    {
+      "id": "social_bounded_connected",
+      "layer": "social",
+      "title": "有边界也有连接能力的人",
+      "shortSummary": "你较能在关系中保持连接，也能保留自己的边界。",
+      "longSummary": "关系建构与爱的能力较好，责任意识未明显承压，社会层面流动较平衡。",
+      "imageKey": "social_bounded_connected",
+      "imagePrompt": "Two people across a table with open space between, warm neutral, no text, 4:3",
+      "primaryTension": "连接与边界在社会关系中较为平衡。",
+      "resourceDescription": "关系建构、爱的能力、责任意识是资源。",
+      "blockedDescription": "社会层面暂未呈现明显单一受阻。",
+      "philosophyLens": [
+        "弗洛姆：成熟的爱是给予——边界让给予可持续。"
+      ],
+      "practices": [
+        "对一位重要的人表达在乎。",
+        "写下你目前真心愿意承担的三条责任。"
+      ]
+    },
+    {
+      "id": "social_boundary_editor",
+      "layer": "social",
+      "title": "关系消耗中的边界整理者",
+      "shortSummary": "你可能在关系中承担过多，边界需要重新整理。",
+      "longSummary": "关系建构维度承压，在关系里投入多、边界不够清晰，容易被消耗。",
+      "imageKey": "social_boundary_editor",
+      "imagePrompt": "A person drawing a circle on the ground, warm neutral, no text, 4:3",
+      "primaryTension": "关系投入多，边界不够清晰，容易被消耗。",
+      "resourceDescription": "你仍在乎关系，愿意投入。",
+      "blockedDescription": "关系建构维度承压。",
+      "philosophyLens": [
+        "阿伦特：边界让你从「被需要」走向「被看见」。"
+      ],
+      "practices": [
+        "练习一次温和而清晰的拒绝。",
+        "写下三条责任，标出哪些是真心愿意承担的。"
+      ]
+    },
+    {
+      "id": "social_responsibility_pressed",
+      "layer": "social",
+      "title": "责任承压者",
+      "shortSummary": "责任、义务或角色期待正在明显消耗你的精神空间。",
+      "longSummary": "责任意识维度承压，外部期待与义务感正在压缩精神流动。",
+      "imageKey": "social_responsibility_pressed",
+      "imagePrompt": "A person beside a stone column holding a thread of light, beige charcoal, no text, 4:3",
+      "primaryTension": "责任与义务正在明显消耗精神空间。",
+      "resourceDescription": "责任意识本身说明你在乎他人与承诺。",
+      "blockedDescription": "责任意识维度承压。",
+      "philosophyLens": [
+        "康德：道德律令需要边界，否则会变成沉重自责。"
+      ],
+      "practices": [
+        "写下三条真心愿意承担的责任，与三条想重新协商的责任。",
+        "当面临选择时，先问：如果没有人知道，我仍会这样选吗？"
+      ]
+    },
+    {
+      "id": "social_blocked_expression",
+      "layer": "social",
+      "title": "情感深但表达受阻者",
+      "shortSummary": "你可能有很深的在乎，但表达、修复和处理裂痕的能力受阻。",
+      "longSummary": "爱的能力维度承压，情感并不浅，但表达与修复难以顺畅展开。",
+      "imageKey": "social_blocked_expression",
+      "imagePrompt": "A person holding a sealed letter to the chest, muted rose gray, no text, 4:3",
+      "primaryTension": "在乎仍在，但表达与修复能力受阻。",
+      "resourceDescription": "情感深度与在乎仍在。",
+      "blockedDescription": "爱的能力维度承压。",
+      "philosophyLens": [
+        "弗洛姆：表达是成熟之爱的第一步。"
+      ],
+      "practices": [
+        "对一位重要的人表达在乎——可以是一条简短的消息。",
+        "写下「被爱」和「被需要」对你来说有什么不同。"
+      ]
+    }
+  ],
+  "layerPortraitRules": [
+    {
+      "portraitId": "value_principled_guardian",
+      "priority": 92,
+      "highDimensions": [
+        "moral_intuition"
+      ],
+      "lowDimensions": [],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [
+        "wealth_view",
+        "aesthetic_value"
+      ],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "value_external_proof_seeker",
+      "priority": 90,
+      "highDimensions": [],
+      "lowDimensions": [
+        "wealth_view"
+      ],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [
+        "aesthetic_value"
+      ],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "value_aesthetic_thinning",
+      "priority": 90,
+      "highDimensions": [],
+      "lowDimensions": [
+        "aesthetic_value"
+      ],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [
+        "wealth_view"
+      ],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "value_coordinate_rebuilder",
+      "priority": 95,
+      "highDimensions": [],
+      "lowDimensions": [],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [],
+      "excludeHighDimensions": [],
+      "minLowCount": 2,
+      "requireNoHigh": true
+    },
+    {
+      "portraitId": "cognition_clear_thinker",
+      "priority": 92,
+      "highDimensions": [
+        "cognitive_integration",
+        "knowledge_structure"
+      ],
+      "lowDimensions": [],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "cognition_order_seeker",
+      "priority": 93,
+      "highDimensions": [],
+      "lowDimensions": [
+        "knowledge_structure",
+        "cognitive_integration"
+      ],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "cognition_overthinking_blocked",
+      "priority": 88,
+      "highDimensions": [],
+      "lowDimensions": [
+        "cognitive_integration"
+      ],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [],
+      "excludeHighDimensions": [
+        "knowledge_structure",
+        "learning_willingness"
+      ],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "cognition_anxious_learner",
+      "priority": 91,
+      "highDimensions": [],
+      "lowDimensions": [
+        "learning_willingness",
+        "knowledge_structure"
+      ],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "life_practitioner",
+      "priority": 92,
+      "highDimensions": [
+        "creativity"
+      ],
+      "lowDimensions": [],
+      "highDimensionsAny": [
+        "meaning",
+        "self_identity"
+      ],
+      "excludeLowDimensions": [],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "life_meaning_seeker",
+      "priority": 88,
+      "highDimensions": [],
+      "lowDimensions": [
+        "meaning"
+      ],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [
+        "creativity"
+      ],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "life_repetitive_self_searcher",
+      "priority": 93,
+      "highDimensions": [],
+      "lowDimensions": [
+        "creativity",
+        "self_identity"
+      ],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "life_vitality_blocked",
+      "priority": 94,
+      "highDimensions": [],
+      "lowDimensions": [
+        "creativity",
+        "meaning"
+      ],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "social_bounded_connected",
+      "priority": 92,
+      "highDimensions": [
+        "relationship_building",
+        "love_capacity"
+      ],
+      "lowDimensions": [],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [
+        "responsibility"
+      ],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "social_boundary_editor",
+      "priority": 91,
+      "highDimensions": [],
+      "lowDimensions": [
+        "relationship_building"
+      ],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "social_responsibility_pressed",
+      "priority": 90,
+      "highDimensions": [],
+      "lowDimensions": [
+        "responsibility"
+      ],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    },
+    {
+      "portraitId": "social_blocked_expression",
+      "priority": 88,
+      "highDimensions": [],
+      "lowDimensions": [
+        "love_capacity"
+      ],
+      "highDimensionsAny": [],
+      "excludeLowDimensions": [],
+      "excludeHighDimensions": [],
+      "requireNoHigh": false
+    }
+  ],
+  "corePortraits": [
+    {
+      "id": "principled_burden_bearer",
+      "title": "原则敏感的责任承压者",
+      "shortSummary": "你对原则、公平和自我一致性较敏感，但现实中的责任、义务和角色期待正在消耗你的精神空间。",
+      "longSummary": "你知道什么是对的，但现实责任让自己很难完全按照内在原则生活。这份画像描述的是：原则感仍在，但承担过多、边界不清的责任正在挤压你的精神流动。",
+      "imageKey": "principled_burden_bearer",
+      "imagePrompt": "A quiet humanistic editorial illustration of a person standing beside a stone column, holding a thin thread of light between both hands, minimal composition, warm beige and muted charcoal palette, philosophical atmosphere, subtle texture, soft natural light, no text, no logo, refined and contemplative, high-end magazine style, 4:3 aspect ratio",
+      "primaryTension": "知道什么是对的，但现实责任让自己很难按照内在原则生活。",
+      "resourceDescription": "道德直觉与内在准则仍是你重要的精神资源。",
+      "blockedDescription": "责任意识与外部期待可能正在消耗你。",
+      "philosophyLens": [
+        "康德提醒我们：道德律令若只停留在内心，而从未在关系中落实边界，就会变成沉重的自责。"
+      ],
+      "practices": [
+        "写下三条你真心愿意承担的责任，与三条你想重新协商的责任。",
+        "当面临选择时，先问：如果没有人知道我的决定，我仍会这样选吗？"
+      ],
+      "matchRules": [
+        {
+          "id": "p01_main",
+          "priority": 92,
+          "requiredCompletedLayers": [],
+          "highDimensions": [
+            "moral_intuition"
+          ],
+          "lowDimensions": [
+            "responsibility"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p01_tension",
+          "priority": 88,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "cross_vs_2",
+            "social_1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clear_values_realistic_tension",
+      "title": "价值清醒的现实拉扯者",
+      "shortSummary": "你并不完全相信外部成功等于人生价值，但现实压力仍会迫使你不断用收入、职位或结果证明自己。",
+      "longSummary": "仍然知道什么值得，但现实收益、工作评价和外部证明持续拉扯自己。你在价值上并非迷失，而是被现实逻辑反复牵引。",
+      "imageKey": "clear_values_realistic_tension",
+      "imagePrompt": "A minimal humanistic illustration of a person standing between a coin-shaped sun and a small blooming plant, restrained composition, muted gold and warm gray palette, thoughtful and elegant, subtle paper grain, soft shadows, philosophical stillness, no text, no logo, premium editorial style, 4:3 aspect ratio",
+      "primaryTension": "仍然知道什么值得，但现实收益、工作评价和外部证明持续拉扯自己。",
+      "resourceDescription": "你对「什么值得」仍有内在判断。",
+      "blockedDescription": "外部证明仍较多地定义你的价值感。",
+      "philosophyLens": [
+        "马克斯·韦伯区分了价值理性与工具理性——当你感到被收入与职位牵引时，往往是工具逻辑压过了价值逻辑。"
+      ],
+      "practices": [
+        "在收入和热爱发生冲突时，写下你真正看重的是什么，哪怕暂时无法完全做到。",
+        "选一天，刻意留出 30 分钟做一件「无用但美好」的事。"
+      ],
+      "matchRules": [
+        {
+          "id": "p02_main",
+          "priority": 90,
+          "requiredCompletedLayers": [],
+          "highDimensions": [
+            "moral_intuition"
+          ],
+          "lowDimensions": [
+            "wealth_view"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p02_alt",
+          "priority": 88,
+          "requiredCompletedLayers": [],
+          "highDimensions": [
+            "aesthetic_value"
+          ],
+          "lowDimensions": [
+            "wealth_view"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p02_tension",
+          "priority": 85,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "cross_vl_1",
+            "value_1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aesthetic_sensitive_under_pressure",
+      "title": "质感敏锐但现实承压者",
+      "shortSummary": "你并没有失去对美、闲暇和生活质感的感受力，只是当下的现实安排让这些部分难以展开。",
+      "longSummary": "仍能感受好生活的质地，但现实任务、责任和效率逻辑压缩了它。美感与原则感可能仍在，但生活空间被挤压。",
+      "imageKey": "aesthetic_sensitive_under_pressure",
+      "imagePrompt": "A serene editorial illustration of a person sitting near a window with a single ceramic cup and a folded paper, warm morning light, minimal interior, muted cream and clay tones, humanistic, quiet, textured, refined, contemplative, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "仍能感受好生活的质地，但现实任务、责任和效率逻辑压缩了它。",
+      "resourceDescription": "审美与生活质感感受仍是你的精神资源。",
+      "blockedDescription": "现实责任或外部证明正在压缩质感空间。",
+      "philosophyLens": [
+        "亚里士多德认为好生活不仅是快乐，而是按德性去活——质感是德性在日常中的可见形式。"
+      ],
+      "practices": [
+        "记录一次最近让你觉得「这就是我想要的生活」的时刻，并追问它与金钱、原则还是美感更相关。",
+        "选一天，刻意留出 30 分钟做一件「无用但美好」的事。"
+      ],
+      "matchRules": [
+        {
+          "id": "p03_main",
+          "priority": 91,
+          "requiredCompletedLayers": [],
+          "highDimensions": [
+            "aesthetic_value"
+          ],
+          "lowDimensions": [
+            "responsibility"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p03_alt",
+          "priority": 89,
+          "requiredCompletedLayers": [],
+          "highDimensions": [
+            "aesthetic_value"
+          ],
+          "lowDimensions": [
+            "wealth_view"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p03_tension",
+          "priority": 86,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "value_2",
+            "cross_vs_3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "information_overload_order_seeker",
+      "title": "信息过载的秩序寻找者",
+      "shortSummary": "你并不是不思考，而是信息、观点和选择太多，让认知系统持续处在整理不完的状态里。",
+      "longSummary": "接触了很多信息，却很难形成稳定的判断秩序。你需要的是筛选与整合，而不只是更多信息。",
+      "imageKey": "information_overload_order_seeker",
+      "imagePrompt": "A thoughtful human figure surrounded by floating paper fragments arranged like a loose constellation, minimal editorial illustration, muted blue gray and ivory palette, calm but slightly tense atmosphere, soft grain texture, philosophical, clean composition, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "接触了很多信息，却很难形成稳定的判断秩序。",
+      "resourceDescription": "你对信息保持警觉，仍有整理秩序的渴望。",
+      "blockedDescription": "认知整合与知识结构仍不稳定。",
+      "philosophyLens": [
+        "康德提醒我们：敢于求知意味着用理性为自己立法，而非被动接受信息投喂。"
+      ],
+      "practices": [
+        "每天固定 15 分钟「主动阅读」——只读你主动选择的内容。",
+        "当陷入反复思考时，写下「我现在能做的一件最小行动」，然后去做。"
+      ],
+      "matchRules": [
+        {
+          "id": "p04_main",
+          "priority": 93,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [
+            "knowledge_structure",
+            "cognitive_integration"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p04_tension",
+          "priority": 88,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "cognition_1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rational_overload_blocked_action",
+      "title": "理性过载的行动受阻者",
+      "shortSummary": "你习惯从认知上理解问题，但有些问题无法靠继续分析解决，需要通过小行动获得新的反馈。",
+      "longSummary": "理解很多，但行动出口不足，思考难以转化成生活改变。分析能力强，但生命层面的表达与意义连接仍受阻。",
+      "imageKey": "rational_overload_blocked_action",
+      "imagePrompt": "A minimalist illustration of a person seated at a desk with a small open door of light in front of them, papers neatly stacked, restrained warm gray palette, quiet philosophical mood, humanistic and refined, subtle texture, no text, no logo, premium editorial style, 4:3 aspect ratio",
+      "primaryTension": "理解很多，但行动出口不足，思考难以转化成生活改变。",
+      "resourceDescription": "认知敏感与反思能力仍是资源。",
+      "blockedDescription": "创造、意义或行动出口仍不足。",
+      "philosophyLens": [
+        "海德格尔说人常被「常人」与日常琐事淹没——有时停下来行动，比继续分析更能找回自己。"
+      ],
+      "practices": [
+        "写下一件「知道但做不到」的事，并列出阻碍它的一个最小外部条件。",
+        "本周完成一件只需 20 分钟、但能带来新反馈的小行动。"
+      ],
+      "matchRules": [
+        {
+          "id": "p05_main",
+          "priority": 90,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [
+            "creativity"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p05_alt",
+          "priority": 88,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [
+            "meaning"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p05_tension",
+          "priority": 85,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "cross_cl_2",
+            "cognition_2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "growth_anxiety_knowledge_collector",
+      "title": "成长焦虑中的知识囤积者",
+      "shortSummary": "你可能积累了很多知识、课程和方法，但这些内容未必真正转化成稳定的生活秩序。",
+      "longSummary": "一直在学习，但学习更多来自焦虑和追赶，而不是内在生长。知识囤积与成长焦虑相互强化。",
+      "imageKey": "growth_anxiety_knowledge_collector",
+      "imagePrompt": "A quiet editorial illustration of a person carrying a stack of books that gradually turn into small birds, muted sage green and beige palette, humanistic, refined, minimal, soft light, subtle grain, contemplative, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "一直在学习，但学习更多来自焦虑和追赶，而不是内在生长。",
+      "resourceDescription": "学习意愿与成长渴望仍在。",
+      "blockedDescription": "知识难以内化，焦虑驱动明显。",
+      "philosophyLens": [
+        "尼采的「成为你自己」不是口号——若学习只为追赶，自我仍会被焦虑定义。"
+      ],
+      "practices": [
+        "每周用一句话总结：这周我真正学到了什么，而不只是「知道了什么」。",
+        "列出三项只为竞争而学的习惯，尝试停掉其中一项一周。"
+      ],
+      "matchRules": [
+        {
+          "id": "p06_main",
+          "priority": 92,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [
+            "learning_willingness",
+            "knowledge_structure"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p06_tension",
+          "priority": 86,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "cognition_3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blocked_vitality_meaning_seeker",
+      "title": "生命流动受阻的意义追问者",
+      "shortSummary": "你不是没有感受力，而是当前生活过于重复，属于自己的表达和意义连接被压缩了。",
+      "longSummary": "你在追问意义，但日常生活中的热情、创造和流动感不足。重复感与意义模糊同时存在。",
+      "imageKey": "blocked_vitality_meaning_seeker",
+      "imagePrompt": "A poetic minimal illustration of a person standing in a dry field where one thin stream of water begins to flow, muted earth tones and pale blue, humanistic, contemplative, refined, soft natural light, subtle texture, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "你在追问意义，但日常生活中的热情、创造和流动感不足。",
+      "resourceDescription": "意义追问本身说明你在意生命方向。",
+      "blockedDescription": "创造力与意义感仍受阻。",
+      "philosophyLens": [
+        "加缪在《西西弗斯神话》中写道：意义未必来自宏大答案，而来自你如何承担此刻的生活。"
+      ],
+      "practices": [
+        "用 10 分钟写下：如果生命只剩一年，我会立刻停止什么、会立刻开始什么。",
+        "列出一样带有你个人痕迹的事物，本周增加一点。"
+      ],
+      "matchRules": [
+        {
+          "id": "p07_main",
+          "priority": 94,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [
+            "creativity",
+            "meaning"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p07_tension",
+          "priority": 88,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "life_1",
+            "cross_cl_1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repetitive_life_self_searcher",
+      "title": "重复生活中的自我寻找者",
+      "shortSummary": "你可能已经完成了很多该完成的事，但仍会问：这些事情里，有多少真正带有我的痕迹？",
+      "longSummary": "日常重复感较强，且自我定义容易被角色、身份和外部安排覆盖。你在寻找「我」的痕迹。",
+      "imageKey": "repetitive_life_self_searcher",
+      "imagePrompt": "A refined editorial illustration of a person walking through a corridor of identical doorways, one doorway softly lit, muted beige and gray palette, minimal composition, philosophical atmosphere, humanistic, subtle paper texture, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "日常重复感较强，且自我定义容易被角色、身份和外部安排覆盖。",
+      "resourceDescription": "对重复的觉察本身是改变的起点。",
+      "blockedDescription": "自我认同与创造表达仍不足。",
+      "philosophyLens": [
+        "尼采的「成为你自己」——在重复中辨认哪些属于角色，哪些属于真正的你。"
+      ],
+      "practices": [
+        "在独处时问自己：抛开所有角色，此刻的我是谁？",
+        "列出一样带有你个人痕迹的事物，每周增加一点。"
+      ],
+      "matchRules": [
+        {
+          "id": "p08_main",
+          "priority": 93,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [
+            "creativity",
+            "self_identity"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p08_tension",
+          "priority": 87,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "life_3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meaning_identity_coordinate_seeker",
+      "title": "意义与自我之间的坐标寻找者",
+      "shortSummary": "你可能不是完全没有目标，而是目标与自我定义之间的连接还没有重新建立起来。",
+      "longSummary": "方向感不稳定，同时对「我是谁、我要什么」的回答也不够清晰。意义与自我两条线都在寻找坐标。",
+      "imageKey": "meaning_identity_coordinate_seeker",
+      "imagePrompt": "A minimal humanistic illustration of a person looking at a small hand-drawn map under soft light, sparse room, muted sand and ink palette, refined philosophical mood, quiet, textured, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "方向感不稳定，同时对「我是谁、我要什么」的回答也不够清晰。",
+      "resourceDescription": "你仍在主动寻找意义与自我。",
+      "blockedDescription": "意义感与自我认同仍不稳定。",
+      "philosophyLens": [
+        "加缪与尼采都提醒我们：意义与自我不是一次回答，而是持续辨认的过程。"
+      ],
+      "practices": [
+        "用 10 分钟写下：如果不需要向任何人证明自己，我想做什么。",
+        "在重要关系里，写下：我是谁、要什么、不能接受什么。"
+      ],
+      "matchRules": [
+        {
+          "id": "p09_main",
+          "priority": 94,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [
+            "meaning",
+            "self_identity"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p09_tension",
+          "priority": 88,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "life_2",
+            "cross_cl_3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relationship_exhaustion_boundary_editor",
+      "title": "关系消耗中的边界整理者",
+      "shortSummary": "你可能不是不在乎关系，而是在关系里承担了太多未被说清的期待和义务。",
+      "longSummary": "在关系和责任中投入很多，但边界不够清晰，容易被消耗。你在学习重新整理关系中的位置。",
+      "imageKey": "relationship_exhaustion_boundary_editor",
+      "imagePrompt": "A calm editorial illustration of a person gently drawing a circle on the ground with a thin line, another faint figure outside the circle, warm neutral palette, humanistic, minimal, dignified, soft light, subtle texture, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "在关系和责任中投入很多，但边界不够清晰，容易被消耗。",
+      "resourceDescription": "你仍在乎关系，愿意投入。",
+      "blockedDescription": "边界与责任压力需要重新整理。",
+      "philosophyLens": [
+        "阿伦特区分劳动、工作与行动——关系中的边界，让你有机会从「被需要」走向「被看见」。"
+      ],
+      "practices": [
+        "练习一次温和而清晰的拒绝：「我现在无法承担这件事，但谢谢你想到我。」",
+        "写下你目前的三条责任，标出哪些是真心愿意承担的。"
+      ],
+      "matchRules": [
+        {
+          "id": "p10_main",
+          "priority": 93,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [
+            "relationship_building",
+            "responsibility"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p10_tension",
+          "priority": 88,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "social_1",
+            "cross_sl_2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deep_feeling_blocked_expression",
+      "title": "情感深但表达受阻者",
+      "shortSummary": "你可能有很深的在乎，只是这些感受不总能顺利说出口，也不总能转化成真实连接。",
+      "longSummary": "情感并不浅，但表达、修复和处理裂痕的能力受阻。在乎与表达之间存在断层。",
+      "imageKey": "deep_feeling_blocked_expression",
+      "imagePrompt": "A delicate humanistic illustration of a person holding a sealed letter close to the chest, soft muted rose and gray palette, minimal composition, quiet emotional depth, subtle paper texture, warm diffuse light, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "情感并不浅，但表达、修复和处理裂痕的能力受阻。",
+      "resourceDescription": "情感深度与在乎仍在。",
+      "blockedDescription": "表达与修复能力仍受阻。",
+      "philosophyLens": [
+        "弗洛姆在《爱的艺术》中写道：成熟的爱是给予，而非索取——表达是给予的第一步。"
+      ],
+      "practices": [
+        "对一位重要的人表达在乎——可以是一条简短的消息。",
+        "写下「被爱」和「被需要」对你来说有什么不同。"
+      ],
+      "matchRules": [
+        {
+          "id": "p11_main",
+          "priority": 91,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [
+            "relationship_building"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p11_alt",
+          "priority": 87,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [
+            "love_capacity",
+            "responsibility"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p11_tension",
+          "priority": 85,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "social_2",
+            "social_3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clear_self_under_real_pressure",
+      "title": "自我清晰但现实承压者",
+      "shortSummary": "你并非不知道自己要什么，只是当下的现实结构让你很难持续按照这个自我感生活。",
+      "longSummary": "你对自己是谁有一定清晰度，但现实责任和外部证明仍在压缩自我空间。自我感与现实结构之间存在张力。",
+      "imageKey": "clear_self_under_real_pressure",
+      "imagePrompt": "A refined editorial illustration of a person holding a small mirror reflecting a calm horizon, muted blue gray and cream palette, humanistic, minimal, philosophical, soft light, subtle grain texture, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "你对自己是谁有一定清晰度，但现实责任和外部证明仍在压缩自我空间。",
+      "resourceDescription": "自我认同相对清晰。",
+      "blockedDescription": "现实责任或外部证明仍在施压。",
+      "philosophyLens": [
+        "尼采的「成为你自己」——清晰只是开始，持续按自我感生活才是实践。"
+      ],
+      "practices": [
+        "在重要关系里，写下：我是谁、要什么、不能接受什么。",
+        "写下三条你真心愿意承担的责任，与三条你想重新协商的责任。"
+      ],
+      "matchRules": [
+        {
+          "id": "p12_main",
+          "priority": 90,
+          "requiredCompletedLayers": [],
+          "highDimensions": [
+            "self_identity"
+          ],
+          "lowDimensions": [
+            "responsibility"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p12_alt",
+          "priority": 88,
+          "requiredCompletedLayers": [],
+          "highDimensions": [
+            "self_identity"
+          ],
+          "lowDimensions": [
+            "wealth_view"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        }
+      ]
+    },
+    {
+      "id": "deep_connection_boundary_needed",
+      "title": "情感深但边界待整理者",
+      "shortSummary": "你有情感深度和连接愿望，但需要让关系更清楚地容纳自我边界，而不是只依靠付出维系。",
+      "longSummary": "有连接能力，也能感受爱，但关系边界仍然容易模糊。情感深与边界清晰可以并存。",
+      "imageKey": "deep_connection_boundary_needed",
+      "imagePrompt": "A humanistic illustration of two figures connected by a soft thread of light, each standing in their own small circle, muted warm gray and amber palette, minimal, refined, emotional but restrained, subtle texture, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "有连接能力，也能感受爱，但关系边界仍然容易模糊。",
+      "resourceDescription": "爱的能力与情感深度是资源。",
+      "blockedDescription": "关系边界仍需整理。",
+      "philosophyLens": [
+        "弗洛姆：成熟的爱是给予——边界让给予可持续，而非耗尽自己。"
+      ],
+      "practices": [
+        "对一位重要的人表达在乎——可以是一条简短的消息。",
+        "练习一次温和而清晰的拒绝。"
+      ],
+      "matchRules": [
+        {
+          "id": "p13_main",
+          "priority": 89,
+          "requiredCompletedLayers": [],
+          "highDimensions": [
+            "love_capacity"
+          ],
+          "lowDimensions": [
+            "relationship_building"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p13_tension",
+          "priority": 86,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "cross_cs_2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clear_analysis_meaning_seeker",
+      "title": "清醒分析中的意义追问者",
+      "shortSummary": "你能分析问题，也能识别观点质量，但理性清晰并不自动带来意义清晰。",
+      "longSummary": "判断框架较强，但生命意义的答案仍然不稳定。认知清晰与意义清晰需要分开看见。",
+      "imageKey": "clear_analysis_meaning_seeker",
+      "imagePrompt": "A minimal editorial illustration of a person observing a small constellation through a simple frame, muted navy, ivory, and warm gray palette, contemplative, intellectual, humanistic, refined texture, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "判断框架较强，但生命意义的答案仍然不稳定。",
+      "resourceDescription": "知识结构与分析能力是资源。",
+      "blockedDescription": "意义感仍不稳定。",
+      "philosophyLens": [
+        "康德：理性可以立法，但意义往往来自你如何承担具体的生活，而非分析本身。"
+      ],
+      "practices": [
+        "用 10 分钟写下：如果生命只剩一年，我会立刻停止什么、会立刻开始什么。",
+        "每天固定 15 分钟主动阅读，建构自己的判断标准。"
+      ],
+      "matchRules": [
+        {
+          "id": "p14_main",
+          "priority": 91,
+          "requiredCompletedLayers": [],
+          "highDimensions": [
+            "knowledge_structure"
+          ],
+          "lowDimensions": [
+            "meaning"
+          ],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p14_tension",
+          "priority": 87,
+          "requiredCompletedLayers": [],
+          "highDimensions": [],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": [
+            "cross_cl_2",
+            "cross_vl_2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principled_aesthetic_sensitive",
+      "title": "原则与质感都敏锐的人",
+      "shortSummary": "你在原则与生活质感上都有较强感受力，这使你更看重生活是否值得、是否正当、是否有内在品质。",
+      "longSummary": "对对错和好生活都敏感，因此不容易被单一成功标准满足。原则与美感共同塑造你的价值坐标。",
+      "imageKey": "principled_aesthetic_sensitive",
+      "imagePrompt": "A quiet high-end editorial illustration of a person arranging a small stone and a flower on a simple table, balanced composition, muted cream, charcoal, and soft green palette, philosophical, humanistic, minimal, subtle paper grain, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "对对错和好生活都敏感，因此不容易被单一成功标准满足。",
+      "resourceDescription": "道德直觉与审美价值均较敏锐。",
+      "blockedDescription": "暂无显著单一受阻维度。",
+      "philosophyLens": [
+        "亚里士多德：德性不仅关乎对错，也关乎生活是否有质地、有闲暇、有非功利的美。"
+      ],
+      "practices": [
+        "记录一次「这就是我想要的生活」的时刻。",
+        "当面临选择时，先问：如果没有人知道我的决定，我仍会这样选吗？"
+      ],
+      "matchRules": [
+        {
+          "id": "p15_main",
+          "priority": 88,
+          "requiredCompletedLayers": [
+            "value"
+          ],
+          "highDimensions": [
+            "moral_intuition",
+            "aesthetic_value"
+          ],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p15_full",
+          "priority": 75,
+          "requiredCompletedLayers": [
+            "value",
+            "cognition",
+            "life",
+            "social"
+          ],
+          "highDimensions": [
+            "moral_intuition",
+            "aesthetic_value"
+          ],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        }
+      ]
+    },
+    {
+      "id": "bounded_connected_person",
+      "title": "有边界也有连接能力的人",
+      "shortSummary": "你有一定的关系成熟度：既能在乎别人，也能保留自己；既能承担责任，也不完全被责任吞没。",
+      "longSummary": "能够在关系中保持连接，也较能看见自己的位置和边界。社会层面的流动与边界较为平衡。",
+      "imageKey": "bounded_connected_person",
+      "imagePrompt": "A serene humanistic illustration of two people sitting across from each other with a small table and open space between them, warm neutral palette, minimal composition, mature emotional tone, soft natural light, subtle texture, no text, no logo, 4:3 aspect ratio",
+      "primaryTension": "能够在关系中保持连接，也较能看见自己的位置和边界。",
+      "resourceDescription": "关系建构、责任意识与爱的能力均较好。",
+      "blockedDescription": "暂无显著单一受阻维度。",
+      "philosophyLens": [
+        "弗洛姆：成熟的爱是给予——你正在实践一种有边界也有深度的连接。"
+      ],
+      "practices": [
+        "对一位重要的人表达在乎。",
+        "写下你目前真心愿意承担的三条责任。"
+      ],
+      "matchRules": [
+        {
+          "id": "p16_main",
+          "priority": 80,
+          "requiredCompletedLayers": [
+            "social"
+          ],
+          "highDimensions": [
+            "relationship_building",
+            "love_capacity",
+            "responsibility"
+          ],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        },
+        {
+          "id": "p16_full",
+          "priority": 70,
+          "requiredCompletedLayers": [
+            "value",
+            "cognition",
+            "life",
+            "social"
+          ],
+          "highDimensions": [
+            "relationship_building",
+            "love_capacity"
+          ],
+          "lowDimensions": [],
+          "highLayers": [],
+          "lowLayers": [],
+          "tensionIds": []
+        }
+      ]
+    }
+  ],
+  "tensionRules": [
+    {
+      "id": "value_1",
+      "scope": "single",
+      "layerScope": "value",
+      "title": "价值标准强，但现实生存逻辑带来冲突",
+      "description": "你的原则感较为清晰，但财富观念仍较多被外部证明牵引，内在价值与现实生存逻辑之间存在张力。",
+      "priority": 5,
+      "requiredLayers": [
+        "value"
+      ],
+      "relatedDimensions": [
+        "moral_intuition",
+        "wealth_view"
+      ],
+      "relatedLayers": [
+        "value"
+      ],
+      "highDimensions": [
+        "moral_intuition"
+      ],
+      "lowDimensions": [
+        "wealth_view"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "value_2",
+      "scope": "single",
+      "layerScope": "value",
+      "title": "原则仍在，但生活质感被压缩",
+      "description": "你仍保有较强的原则感，但审美与生活质感感受相对稀薄，好生活的想象有时被现实挤到边缘。",
+      "priority": 5,
+      "requiredLayers": [
+        "value"
+      ],
+      "relatedDimensions": [
+        "moral_intuition",
+        "aesthetic_value"
+      ],
+      "relatedLayers": [
+        "value"
+      ],
+      "highDimensions": [
+        "moral_intuition"
+      ],
+      "lowDimensions": [
+        "aesthetic_value"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "value_3",
+      "scope": "single",
+      "layerScope": "value",
+      "title": "外部证明增强，生活质感变薄",
+      "description": "收入与成就仍较多定义你的价值感，同时生活中的美感与闲暇感受不足，功利逻辑压缩了质感空间。",
+      "priority": 5,
+      "requiredLayers": [
+        "value"
+      ],
+      "relatedDimensions": [
+        "wealth_view",
+        "aesthetic_value"
+      ],
+      "relatedLayers": [
+        "value"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "wealth_view",
+        "aesthetic_value"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "value_4",
+      "scope": "single",
+      "layerScope": "value",
+      "title": "正在重新寻找价值坐标",
+      "description": "你在价值层面的多个维度都显示出调整期的特征，或许正在重新辨认什么值得、什么正确。",
+      "priority": 3,
+      "requiredLayers": [
+        "value"
+      ],
+      "relatedDimensions": [
+        "moral_intuition",
+        "wealth_view",
+        "aesthetic_value"
+      ],
+      "relatedLayers": [
+        "value"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "moral_intuition",
+        "wealth_view",
+        "aesthetic_value"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "value_5",
+      "scope": "single",
+      "layerScope": "value",
+      "title": "原则、价值与生活质感较为一致",
+      "description": "你在道德直觉、财富观念与审美价值上呈现出相对一致的倾向，内在价值坐标较为稳定。",
+      "priority": 2,
+      "requiredLayers": [
+        "value"
+      ],
+      "relatedDimensions": [
+        "moral_intuition",
+        "wealth_view",
+        "aesthetic_value"
+      ],
+      "relatedLayers": [
+        "value"
+      ],
+      "highDimensions": [
+        "moral_intuition",
+        "wealth_view",
+        "aesthetic_value"
+      ],
+      "lowDimensions": [],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cognition_1",
+      "scope": "single",
+      "layerScope": "cognition",
+      "title": "信息很多，但认知秩序不足",
+      "description": "你较多地被反复思考困住，同时缺乏稳定的认知框架，信息丰富却难以转化为清晰判断。",
+      "priority": 5,
+      "requiredLayers": [
+        "cognition"
+      ],
+      "relatedDimensions": [
+        "cognitive_integration",
+        "knowledge_structure"
+      ],
+      "relatedLayers": [
+        "cognition"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "cognitive_integration",
+        "knowledge_structure"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cognition_2",
+      "scope": "single",
+      "layerScope": "cognition",
+      "title": "懂很多，却仍被焦虑困住",
+      "description": "思考与信息消耗较多，学习动力仍被焦虑驱动，「知道」与「做到」之间的落差持续存在。",
+      "priority": 5,
+      "requiredLayers": [
+        "cognition"
+      ],
+      "relatedDimensions": [
+        "cognitive_integration",
+        "learning_willingness"
+      ],
+      "relatedLayers": [
+        "cognition"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "cognitive_integration",
+        "learning_willingness"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cognition_3",
+      "scope": "single",
+      "layerScope": "cognition",
+      "title": "成长被焦虑驱动，知识难以内化",
+      "description": "你仍在学习，但动力多来自怕被落下，知识结构也难以稳定沉淀为可用的判断框架。",
+      "priority": 5,
+      "requiredLayers": [
+        "cognition"
+      ],
+      "relatedDimensions": [
+        "learning_willingness",
+        "knowledge_structure"
+      ],
+      "relatedLayers": [
+        "cognition"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "learning_willingness",
+        "knowledge_structure"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cognition_4",
+      "scope": "single",
+      "layerScope": "cognition",
+      "title": "思考、学习与信息都处在高消耗状态",
+      "description": "认知层面的多个维度都显示出高消耗特征，思考、学习与信息处理同时带来压力。",
+      "priority": 3,
+      "requiredLayers": [
+        "cognition"
+      ],
+      "relatedDimensions": [
+        "cognitive_integration",
+        "learning_willingness",
+        "knowledge_structure"
+      ],
+      "relatedLayers": [
+        "cognition"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "cognitive_integration",
+        "learning_willingness",
+        "knowledge_structure"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cognition_5",
+      "scope": "single",
+      "layerScope": "cognition",
+      "title": "有判断框架的清醒思考者",
+      "description": "你能在思考中保持整合，学习由内驱动，并能主动建构认知框架，是较为清醒的认知状态。",
+      "priority": 2,
+      "requiredLayers": [
+        "cognition"
+      ],
+      "relatedDimensions": [
+        "cognitive_integration",
+        "learning_willingness",
+        "knowledge_structure"
+      ],
+      "relatedLayers": [
+        "cognition"
+      ],
+      "highDimensions": [
+        "cognitive_integration",
+        "learning_willingness",
+        "knowledge_structure"
+      ],
+      "lowDimensions": [],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "life_1",
+      "scope": "single",
+      "layerScope": "life",
+      "title": "重复感强，生命流动不足",
+      "description": "创造与表达出口不足，意义感也较难稳定连接，日常生活较多停留在重复与惯性中。",
+      "priority": 5,
+      "requiredLayers": [
+        "life"
+      ],
+      "relatedDimensions": [
+        "creativity",
+        "meaning"
+      ],
+      "relatedLayers": [
+        "life"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "creativity",
+        "meaning"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "life_2",
+      "scope": "single",
+      "layerScope": "life",
+      "title": "方向不清，且自我定义不稳",
+      "description": "意义感模糊的同时，自我认同也不够稳定，你或许仍在辨认自己想成为谁。",
+      "priority": 5,
+      "requiredLayers": [
+        "life"
+      ],
+      "relatedDimensions": [
+        "meaning",
+        "self_identity"
+      ],
+      "relatedLayers": [
+        "life"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "meaning",
+        "self_identity"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "life_3",
+      "scope": "single",
+      "layerScope": "life",
+      "title": "表达出口不足，自我感被压缩",
+      "description": "自我表达与创造较少，自我认同也受角色束缚，你的生命感在表达层面受到压缩。",
+      "priority": 5,
+      "requiredLayers": [
+        "life"
+      ],
+      "relatedDimensions": [
+        "creativity",
+        "self_identity"
+      ],
+      "relatedLayers": [
+        "life"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "creativity",
+        "self_identity"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "life_4",
+      "scope": "single",
+      "layerScope": "life",
+      "title": "正在从惯性中醒来",
+      "description": "生命层面的多个维度都显示出调整特征，你或许正在从生存惯性中重新寻找自己的位置。",
+      "priority": 3,
+      "requiredLayers": [
+        "life"
+      ],
+      "relatedDimensions": [
+        "creativity",
+        "meaning",
+        "self_identity"
+      ],
+      "relatedLayers": [
+        "life"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "creativity",
+        "meaning",
+        "self_identity"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "life_5",
+      "scope": "single",
+      "layerScope": "life",
+      "title": "有自我表达能力的生命实践者",
+      "description": "你仍能创造与表达，意义感相对清晰，自我认同也较稳定，生命感在多个维度上流动。",
+      "priority": 2,
+      "requiredLayers": [
+        "life"
+      ],
+      "relatedDimensions": [
+        "creativity",
+        "meaning",
+        "self_identity"
+      ],
+      "relatedLayers": [
+        "life"
+      ],
+      "highDimensions": [
+        "creativity",
+        "meaning",
+        "self_identity"
+      ],
+      "lowDimensions": [],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "social_1",
+      "scope": "single",
+      "layerScope": "social",
+      "title": "高消耗关系中的责任承担者",
+      "description": "你在关系中较难守住边界，同时责任感多与压力相连，付出多却常感到被掏空。",
+      "priority": 5,
+      "requiredLayers": [
+        "social"
+      ],
+      "relatedDimensions": [
+        "relationship_building",
+        "responsibility"
+      ],
+      "relatedLayers": [
+        "social"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "relationship_building",
+        "responsibility"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "social_2",
+      "scope": "single",
+      "layerScope": "social",
+      "title": "付出很多，但情感流动不足",
+      "description": "你承担了许多责任，但情感表达与修复仍受阻，在乎却难以顺畅流动。",
+      "priority": 5,
+      "requiredLayers": [
+        "social"
+      ],
+      "relatedDimensions": [
+        "responsibility",
+        "love_capacity"
+      ],
+      "relatedLayers": [
+        "social"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "responsibility",
+        "love_capacity"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "social_3",
+      "scope": "single",
+      "layerScope": "social",
+      "title": "渴望连接，但表达与修复受阻",
+      "description": "你仍渴望真实连接，但边界模糊、情感也难以表达与修复，关系中的流动感不足。",
+      "priority": 5,
+      "requiredLayers": [
+        "social"
+      ],
+      "relatedDimensions": [
+        "relationship_building",
+        "love_capacity"
+      ],
+      "relatedLayers": [
+        "social"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "relationship_building",
+        "love_capacity"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "social_4",
+      "scope": "single",
+      "layerScope": "social",
+      "title": "正在整理关系、责任与爱的边界",
+      "description": "社会层面的多个维度都显示出整理期的特征，你或许正在重新辨认关系中的位置与边界。",
+      "priority": 3,
+      "requiredLayers": [
+        "social"
+      ],
+      "relatedDimensions": [
+        "relationship_building",
+        "responsibility",
+        "love_capacity"
+      ],
+      "relatedLayers": [
+        "social"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "relationship_building",
+        "responsibility",
+        "love_capacity"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "social_5",
+      "scope": "single",
+      "layerScope": "social",
+      "title": "有边界也有连接能力的人",
+      "description": "你能在关系中保持边界，自愿承担责任，情感也能流动，连接与自我保护较为平衡。",
+      "priority": 2,
+      "requiredLayers": [
+        "social"
+      ],
+      "relatedDimensions": [
+        "relationship_building",
+        "responsibility",
+        "love_capacity"
+      ],
+      "relatedLayers": [
+        "social"
+      ],
+      "highDimensions": [
+        "relationship_building",
+        "responsibility",
+        "love_capacity"
+      ],
+      "lowDimensions": [],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_vl_1",
+      "scope": "cross",
+      "title": "知道什么值得，但难以真实地活着",
+      "description": "价值判断相对清晰，但生命层面的创造、意义与自我认同仍受阻，「值得」与「活着」之间存在落差。",
+      "priority": 10,
+      "requiredLayers": [
+        "value",
+        "life"
+      ],
+      "relatedDimensions": [],
+      "relatedLayers": [
+        "value",
+        "life"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [],
+      "highLayers": [
+        "value"
+      ],
+      "lowLayers": [
+        "life"
+      ]
+    },
+    {
+      "id": "cross_vl_2",
+      "scope": "cross",
+      "title": "原则清晰，但意义连接不足",
+      "description": "你对原则与公平较敏感，但意义感仍模糊，道德清晰尚未完全转化为生命的意义连接。",
+      "priority": 9,
+      "requiredLayers": [
+        "value",
+        "life"
+      ],
+      "relatedDimensions": [
+        "moral_intuition",
+        "meaning"
+      ],
+      "relatedLayers": [
+        "value",
+        "life"
+      ],
+      "highDimensions": [
+        "moral_intuition"
+      ],
+      "lowDimensions": [
+        "meaning"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_vl_3",
+      "scope": "cross",
+      "title": "生活质感和自我表达同时受阻",
+      "description": "审美与生活质感感受稀薄的同时，创造与表达出口也不足，好生活与自我痕迹都难以留下。",
+      "priority": 8,
+      "requiredLayers": [
+        "value",
+        "life"
+      ],
+      "relatedDimensions": [
+        "aesthetic_value",
+        "creativity"
+      ],
+      "relatedLayers": [
+        "value",
+        "life"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "aesthetic_value",
+        "creativity"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_cl_1",
+      "scope": "cross",
+      "title": "想得很多，但意义不清",
+      "description": "反复思考消耗较多，意义感却难以稳定，认知活跃与生命方向之间形成张力。",
+      "priority": 9,
+      "requiredLayers": [
+        "cognition",
+        "life"
+      ],
+      "relatedDimensions": [
+        "cognitive_integration",
+        "meaning"
+      ],
+      "relatedLayers": [
+        "cognition",
+        "life"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "cognitive_integration",
+        "meaning"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_cl_2",
+      "scope": "cross",
+      "title": "判断框架较强，但表达出口不足",
+      "description": "你有较好的认知框架与判断标准，但创造与自我表达仍受阻，「看清」尚未充分转化为「活出」。",
+      "priority": 7,
+      "requiredLayers": [
+        "cognition",
+        "life"
+      ],
+      "relatedDimensions": [
+        "knowledge_structure",
+        "creativity"
+      ],
+      "relatedLayers": [
+        "cognition",
+        "life"
+      ],
+      "highDimensions": [
+        "knowledge_structure"
+      ],
+      "lowDimensions": [
+        "creativity"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_cl_3",
+      "scope": "cross",
+      "title": "一直成长，却不确定自己想成为谁",
+      "description": "学习动力仍被焦虑驱动，自我认同也不够稳定，成长忙碌却方向感不足。",
+      "priority": 8,
+      "requiredLayers": [
+        "cognition",
+        "life"
+      ],
+      "relatedDimensions": [
+        "learning_willingness",
+        "self_identity"
+      ],
+      "relatedLayers": [
+        "cognition",
+        "life"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "learning_willingness",
+        "self_identity"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_sl_1",
+      "scope": "cross",
+      "title": "责任压缩了自我表达",
+      "description": "责任感多与压力相连，同时创造与表达出口不足，责任承担挤占了自我表达的空间。",
+      "priority": 9,
+      "requiredLayers": [
+        "social",
+        "life"
+      ],
+      "relatedDimensions": [
+        "responsibility",
+        "creativity"
+      ],
+      "relatedLayers": [
+        "social",
+        "life"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "responsibility",
+        "creativity"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_sl_2",
+      "scope": "cross",
+      "title": "在关系里失去自我边界",
+      "description": "关系边界模糊的同时，自我认同也不稳定，你或许在连接中较难保持自己的位置。",
+      "priority": 10,
+      "requiredLayers": [
+        "social",
+        "life"
+      ],
+      "relatedDimensions": [
+        "relationship_building",
+        "self_identity"
+      ],
+      "relatedLayers": [
+        "social",
+        "life"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "relationship_building",
+        "self_identity"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_sl_3",
+      "scope": "cross",
+      "title": "渴望连接，但生命感变弱",
+      "description": "情感表达受阻的同时，意义感也模糊，关系中的渴望与生命的流动感同时减弱。",
+      "priority": 8,
+      "requiredLayers": [
+        "social",
+        "life"
+      ],
+      "relatedDimensions": [
+        "love_capacity",
+        "meaning"
+      ],
+      "relatedLayers": [
+        "social",
+        "life"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "love_capacity",
+        "meaning"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_vs_1",
+      "scope": "cross",
+      "title": "原则感强，但关系边界难处理",
+      "description": "你对原则与公平较敏感，但在关系中仍较难守住边界，道德清晰与关系实践之间存在落差。",
+      "priority": 9,
+      "requiredLayers": [
+        "value",
+        "social"
+      ],
+      "relatedDimensions": [
+        "moral_intuition",
+        "relationship_building"
+      ],
+      "relatedLayers": [
+        "value",
+        "social"
+      ],
+      "highDimensions": [
+        "moral_intuition"
+      ],
+      "lowDimensions": [
+        "relationship_building"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_vs_2",
+      "scope": "cross",
+      "title": "外部证明和责任压力同时牵引你",
+      "description": "财富观念仍被外部证明牵引，责任感也与压力紧密相连，现实压力从价值与社会两侧同时作用。",
+      "priority": 8,
+      "requiredLayers": [
+        "value",
+        "social"
+      ],
+      "relatedDimensions": [
+        "wealth_view",
+        "responsibility"
+      ],
+      "relatedLayers": [
+        "value",
+        "social"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "wealth_view",
+        "responsibility"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_vs_3",
+      "scope": "cross",
+      "title": "你仍能感受好生活，但现实责任压缩了它",
+      "description": "你仍保有审美与生活质感，但责任压力较大，好生活的感受被现实承担所压缩。",
+      "priority": 7,
+      "requiredLayers": [
+        "value",
+        "social"
+      ],
+      "relatedDimensions": [
+        "aesthetic_value",
+        "responsibility"
+      ],
+      "relatedLayers": [
+        "value",
+        "social"
+      ],
+      "highDimensions": [
+        "aesthetic_value"
+      ],
+      "lowDimensions": [
+        "responsibility"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_cs_1",
+      "scope": "cross",
+      "title": "想得很多，也很难在关系中表达边界",
+      "description": "反复思考消耗较多，关系边界也模糊，认知活跃与关系中的自我保护同时受阻。",
+      "priority": 9,
+      "requiredLayers": [
+        "cognition",
+        "social"
+      ],
+      "relatedDimensions": [
+        "cognitive_integration",
+        "relationship_building"
+      ],
+      "relatedLayers": [
+        "cognition",
+        "social"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "cognitive_integration",
+        "relationship_building"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_cs_2",
+      "scope": "cross",
+      "title": "理解能力强，但情感表达受阻",
+      "description": "你有较好的认知框架与判断能力，但情感表达与修复仍困难，理解与感受之间存在断层。",
+      "priority": 8,
+      "requiredLayers": [
+        "cognition",
+        "social"
+      ],
+      "relatedDimensions": [
+        "knowledge_structure",
+        "love_capacity"
+      ],
+      "relatedLayers": [
+        "cognition",
+        "social"
+      ],
+      "highDimensions": [
+        "knowledge_structure"
+      ],
+      "lowDimensions": [
+        "love_capacity"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    },
+    {
+      "id": "cross_cs_3",
+      "scope": "cross",
+      "title": "成长焦虑与责任压力相互强化",
+      "description": "学习仍被焦虑驱动，责任也多与压力相连，成长与承担两条线同时带来消耗。",
+      "priority": 8,
+      "requiredLayers": [
+        "cognition",
+        "social"
+      ],
+      "relatedDimensions": [
+        "learning_willingness",
+        "responsibility"
+      ],
+      "relatedLayers": [
+        "cognition",
+        "social"
+      ],
+      "highDimensions": [],
+      "lowDimensions": [
+        "learning_willingness",
+        "responsibility"
+      ],
+      "highLayers": [],
+      "lowLayers": []
+    }
+  ],
+  "philosophyByLayer": {
+    "value": [
+      "亚里士多德认为，好生活（eudaimonia）不仅是快乐，而是按德性去活。你的价值层面结果，提示哪些德性实践仍与你同在，哪些被现实挤到了边缘。",
+      "马克斯·韦伯区分了价值理性与工具理性——当你感到「知道什么对却做不到」时，往往是工具逻辑压过了价值逻辑。"
+    ],
+    "cognition": [
+      "康德提醒我们：敢于求知（Sapere aude）意味着用理性为自己立法，而非被动接受信息投喂。",
+      "海德格尔说人常被「常人」与日常琐事淹没——你的认知状态，反映你是否仍能在忙碌中为自己保留思考的空间。"
+    ],
+    "life": [
+      "加缪在《西西弗斯神话》中写道：必须想象西西弗斯是幸福的——意义未必来自宏大答案，而来自你如何承担此刻的生活。",
+      "尼采的「成为你自己」不是口号，而是持续辨认：哪些生命感属于你，哪些只是角色与惯性。"
+    ],
+    "social": [
+      "阿伦特区分了劳动、工作与行动——关系中的边界，让你有机会从「被需要」走向「被看见」。",
+      "弗洛姆在《爱的艺术》中写道：成熟的爱是给予，而非索取——你的社会层面结果，提示爱在给予与边界之间如何摆动。"
+    ]
+  },
+  "practicesByLayer": {
+    "value": [
+      "写下三件最近让你觉得「值得」的事，并追问：它们与金钱、原则还是美感更相关？",
+      "选一天，刻意留出 30 分钟做一件「无用但美好」的事，观察自己的感受变化。",
+      "当面临选择时，先问：如果没有人知道我的决定，我仍会这样选吗？"
+    ],
+    "cognition": [
+      "每天固定 15 分钟「主动阅读」——只读你主动选择的内容，关闭算法推荐入口。",
+      "当陷入反复思考时，写下「我现在能做的一件最小行动」，然后去做。",
+      "每周用一句话总结：这周我真正学到了什么，而不只是「知道了什么」。"
+    ],
+    "life": [
+      "列出一样带有你个人痕迹的事物（文字、料理、对话、作品），每周增加一点。",
+      "用 10 分钟写下：如果生命只剩一年，我会立刻停止什么、会立刻开始什么。",
+      "在独处时问自己：抛开所有角色，此刻的我是谁？"
+    ],
+    "social": [
+      "练习一次温和而清晰的拒绝：「我现在无法承担这件事，但谢谢你想到我。」",
+      "对一位重要的人表达在乎——可以是一条简短的消息。",
+      "写下你目前的三条责任，标出哪些是真心愿意承担的，哪些可能需要重新协商。"
+    ]
+  },
+  "portraitImages": {
+    "principled_burden_bearer": "/portraits/principled_burden_bearer.svg",
+    "clear_values_realistic_tension": "/portraits/clear_values_realistic_tension.svg",
+    "aesthetic_sensitive_under_pressure": "/portraits/aesthetic_sensitive_under_pressure.svg",
+    "information_overload_order_seeker": "/portraits/information_overload_order_seeker.svg",
+    "rational_overload_blocked_action": "/portraits/rational_overload_blocked_action.svg",
+    "growth_anxiety_knowledge_collector": "/portraits/growth_anxiety_knowledge_collector.svg",
+    "blocked_vitality_meaning_seeker": "/portraits/blocked_vitality_meaning_seeker.svg",
+    "repetitive_life_self_searcher": "/portraits/repetitive_life_self_searcher.svg",
+    "meaning_identity_coordinate_seeker": "/portraits/meaning_identity_coordinate_seeker.svg",
+    "relationship_exhaustion_boundary_editor": "/portraits/relationship_exhaustion_boundary_editor.svg",
+    "deep_feeling_blocked_expression": "/portraits/deep_feeling_blocked_expression.svg",
+    "clear_self_under_real_pressure": "/portraits/clear_self_under_real_pressure.svg",
+    "deep_connection_boundary_needed": "/portraits/deep_connection_boundary_needed.svg",
+    "clear_analysis_meaning_seeker": "/portraits/clear_analysis_meaning_seeker.svg",
+    "principled_aesthetic_sensitive": "/portraits/principled_aesthetic_sensitive.svg",
+    "bounded_connected_person": "/portraits/bounded_connected_person.svg",
+    "value_principled_guardian": "/portraits/value_principled_guardian.svg",
+    "value_external_proof_seeker": "/portraits/value_external_proof_seeker.svg",
+    "value_aesthetic_thinning": "/portraits/value_aesthetic_thinning.svg",
+    "value_coordinate_rebuilder": "/portraits/value_coordinate_rebuilder.svg",
+    "cognition_clear_thinker": "/portraits/cognition_clear_thinker.svg",
+    "cognition_order_seeker": "/portraits/cognition_order_seeker.svg",
+    "cognition_overthinking_blocked": "/portraits/cognition_overthinking_blocked.svg",
+    "cognition_anxious_learner": "/portraits/cognition_anxious_learner.svg",
+    "life_practitioner": "/portraits/life_practitioner.svg",
+    "life_meaning_seeker": "/portraits/life_meaning_seeker.svg",
+    "life_repetitive_self_searcher": "/portraits/life_repetitive_self_searcher.svg",
+    "life_vitality_blocked": "/portraits/life_vitality_blocked.svg",
+    "social_bounded_connected": "/portraits/social_bounded_connected.svg",
+    "social_boundary_editor": "/portraits/social_boundary_editor.svg",
+    "social_responsibility_pressed": "/portraits/social_responsibility_pressed.svg",
+    "social_blocked_expression": "/portraits/social_blocked_expression.svg"
+  },
+  "fullPortraitSuffixes": [
+    "精神生活探索者",
+    "内在结构整理者",
+    "生命流动追问者",
+    "关系与价值承压者",
+    "清醒中的成长者"
+  ],
+  "profileSummary": "这份报告不是为了判断你是否「正常」，也不是为了给你的精神生活打分。它试图描述你当前在价值判断、认知方式、生命感受与社会关系中的倾向结构，帮助你看见自己正在被什么牵引、被什么消耗，以及可能从哪里重新获得流动感。"
+}

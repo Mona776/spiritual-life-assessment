@@ -4,9 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "npm run content:build && next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "content:export": "tsx scripts/export-content.ts",
+    "content:build": "node scripts/build-content.mjs",
+    "content:sync": "npm run content:export && npm run content:build"
   },
   "dependencies": {
     "next": "16.2.6",
@@ -14,6 +17,7 @@
     "react-dom": "19.2.4"
   },
   "devDependencies": {
+    "@google/stitch-sdk": "^0.3.5",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
@@ -21,6 +25,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
     "tailwindcss": "^4",
+    "tsx": "^4.22.3",
     "typescript": "^5"
   }
 }
