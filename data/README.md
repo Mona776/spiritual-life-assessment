@@ -15,13 +15,13 @@ npm run dev
 npm run build   # 已自动先执行 content:build
 ```
 
-## 从旧版 TS 重新导出 CSV（可选）
+## ⚠️ 关于 content:sync 的警告
 
-若修改了 `lib/*.ts` 源码想同步回 CSV：
+`content:sync`（= `content:export` + `content:build`）会先从 `scripts/export-content.ts` 的**硬编码数据**重新生成 CSV，再构建 JSON。这会**覆盖** `data/csv/brand.csv` 等手动修改的文件。
 
-```bash
-npm run content:sync   # export + build
-```
+**日常工作流**：直接编辑 CSV → `npm run content:build`，不要用 `content:sync`。
+
+如果非要用 `content:sync`，需先同步更新 `scripts/export-content.ts` 里对应的硬编码常量（如 `ASSESSMENT_NAME`、`ASSESSMENT_TAGLINE`）。
 
 ## CSV 文件说明
 

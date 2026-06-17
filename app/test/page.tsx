@@ -55,10 +55,19 @@ export default function TestPage() {
   const layerLabel = currentLayer ? LAYER_LABELS[currentLayer] : undefined;
 
   const chapterInfo = useMemo(() => {
-    if (!session || session.testMode !== "full" || !currentLayer) return null;
-    const layers = session.selectedLayers;
-    const chapterIndex = layers.indexOf(currentLayer) + 1;
-    return `第 ${chapterIndex} / ${layers.length} 章`;
+    if (!session || !currentLayer) return null;
+    if (session.testMode === "full") {
+      const layers = session.selectedLayers;
+      const chapterIndex = layers.indexOf(currentLayer) + 1;
+      return `第 ${chapterIndex} / ${layers.length} 章`;
+    }
+    // 顺序单层测试：显示整体完成进度
+    const ALL_LAYER_COUNT = 4;
+    const done = session.completedLayers?.length ?? 0;
+    if (done > 0) {
+      return `已完成 ${done} / ${ALL_LAYER_COUNT} 个层面`;
+    }
+    return null;
   }, [session, currentLayer]);
 
   const persist = useCallback(

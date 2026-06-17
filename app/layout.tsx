@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { EB_Garamond, Inter, Manrope } from "next/font/google";
 import { ScrollToTop } from "@/components/ScrollToTop";
+import { DevToolbar } from "@/components/DevToolbar";
 import { ASSESSMENT_TAGLINE, PAGE_TITLE, SITE_NAME } from "@/lib/brand";
 import "./globals.css";
 
@@ -49,6 +50,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         <ScrollToTop />
         {children}
+        {process.env.NODE_ENV === "development" && <DevToolbar />}
       </body>
     </html>
   );

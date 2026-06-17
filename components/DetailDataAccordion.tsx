@@ -1,16 +1,14 @@
 "use client";
 
 import { useState } from "react";
-import type { DimensionResult, LayerResult } from "@/lib/types";
+import type { DimensionResult } from "@/lib/types";
 import { MaterialIcon } from "./MaterialIcon";
 
 type DetailDataAccordionProps = {
-  layerResults: LayerResult[];
   dimensionResults: DimensionResult[];
 };
 
 export function DetailDataAccordion({
-  layerResults,
   dimensionResults,
 }: DetailDataAccordionProps) {
   const [open, setOpen] = useState(false);
@@ -35,39 +33,18 @@ export function DetailDataAccordion({
           open ? "max-h-[800px] p-8 md:p-10" : "max-h-0 p-0 border-0"
         }`}
       >
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
-          <div>
-            <h4 className="font-label-caps text-primary mb-4">层面概览</h4>
-            <div className="space-y-2 text-sm">
-              {layerResults.map((l) => (
-                <div
-                  key={l.key}
-                  className="flex justify-between border-b border-outline-variant/20 py-2"
-                >
-                  <span className="text-on-surface">{l.label}</span>
-                  <span className="text-on-surface-variant">
-                    {l.levelLabel} · {Math.round(l.normalizedScore)}%
-                  </span>
-                </div>
-              ))}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-0">
+          {dimensionResults.map((d) => (
+            <div
+              key={d.key}
+              className="flex justify-between border-b border-outline-variant/20 py-2 gap-4 text-sm"
+            >
+              <span className="text-on-surface shrink-0">{d.label}</span>
+              <span className="text-on-surface-variant text-right">
+                {d.levelLabel} · {Math.round(d.normalizedScore)}%
+              </span>
             </div>
-          </div>
-          <div>
-            <h4 className="font-label-caps text-primary mb-4">维度明细</h4>
-            <div className="space-y-2 text-sm max-h-64 overflow-y-auto">
-              {dimensionResults.map((d) => (
-                <div
-                  key={d.key}
-                  className="flex justify-between border-b border-outline-variant/20 py-2 gap-4"
-                >
-                  <span className="text-on-surface shrink-0">{d.label}</span>
-                  <span className="text-on-surface-variant text-right">
-                    {d.levelLabel} · {Math.round(d.normalizedScore)}%
-                  </span>
-                </div>
-              ))}
-            </div>
-          </div>
+          ))}
         </div>
       </div>
     </section>

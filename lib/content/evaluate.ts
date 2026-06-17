@@ -1,4 +1,4 @@
-import { isHigh, isLow } from "../scoring";
+import { isHigh, isLow, isVeryLow } from "../scoring";
 import type {
   DimensionKey,
   DimensionResult,
@@ -78,9 +78,12 @@ export function evaluateTensionRule(
     if (!r || !isHigh(r.rawScore)) return false;
   }
 
+  // 自反型张力使用更严格的 L 阈值（<2.5），矛盾型张力使用标准阈值（<3.0）
+  const checkLow = rule.scope === "reflexive" ? isVeryLow : isLow;
+
   for (const d of rule.lowDimensions) {
     const r = dims[d];
-    if (!r || !isLow(r.rawScore)) return false;
+    if (!r || !checkLow(r.rawScore)) return false;
   }
 
   for (const l of rule.highLayers) {

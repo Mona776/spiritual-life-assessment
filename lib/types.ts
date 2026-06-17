@@ -64,7 +64,24 @@ export type DimensionResult = {
   leftLabel: string;
   rightLabel: string;
   interpretation: string;
+  /** 「未竟之问」区块专用文字 */
+  unclearDescription: string;
 };
+
+/**
+ * 层面内部状态：根据3个维度的 H/L 分布和得分强度判断。
+ * clear_h / clear_l: 3:0 绝对多数
+ * mild_h / mild_l: 2:1 温和多数
+ * ambiguous: 三个维度均在 [2.5, 3.5]，无明确方向
+ * contradiction: 同时存在强 H（≥4.0）和强 L（<2.5），内部有真实张力
+ */
+export type LayerState =
+  | "clear_h"
+  | "mild_h"
+  | "ambiguous"
+  | "contradiction"
+  | "mild_l"
+  | "clear_l";
 
 export type LayerResult = {
   key: LayerKey;
@@ -74,6 +91,10 @@ export type LayerResult = {
   level: ResultLevel;
   levelLabel: string;
   summary: string;
+  /** 层面内部哲学状态 */
+  state: LayerState;
+  /** 对应状态的叙述性修饰语 */
+  stateModifier: string;
 };
 
 export type CoreTension = {
@@ -120,9 +141,16 @@ export type Report = {
   scope: ReportScope;
   completedLayers: LayerKey[];
   missingLayers: LayerKey[];
+  /** 本次测试中最后完成的层面（用于 multi_layer 时高亮最新完成层） */
+  recentLayer: LayerKey;
   portraitId?: string;
   portrait?: Portrait;
   portraitSource?: PortraitSource;
+  /**
+   * multi_layer 时各已完成层面的独立局部画像列表。
+   * single_layer 和 full 时为空数组。
+   */
+  layerPortraits: { layer: LayerKey; portrait: Portrait }[];
   profileImageUrl: string;
   usedPortrait: boolean;
   /** true = 未命中任何库内画像，主标题为通用概览文案 */
@@ -137,8 +165,9 @@ export type Report = {
   layerResults: LayerResult[];
   dimensionResults: DimensionResult[];
   coreTensions: CoreTension[];
+  reflexiveTensions: CoreTension[];
   resources: DimensionResult[];
-  blockedAreas: DimensionResult[];
+  unclearDimensions: DimensionResult[];
   philosophyLens: string[];
   practices: string[];
   showSafetyNotice: boolean;

@@ -9,6 +9,7 @@ type ReportHeaderProps = {
   primaryTension?: string;
   usedPortrait?: boolean;
   isFallbackTitle?: boolean;
+  philosophers?: string[];
 };
 
 export function ReportHeader({
@@ -20,7 +21,9 @@ export function ReportHeader({
   primaryTension,
   usedPortrait,
   isFallbackTitle,
+  philosophers = [],
 }: ReportHeaderProps) {
+  const validPhilosophers = philosophers.filter((p) => p && !p.includes("待补充"));
   return (
     <section className="mb-12">
       <div className="rounded-xl border border-outline-variant/40 bg-surface-container-low px-5 py-4 mb-8">
@@ -68,7 +71,21 @@ export function ReportHeader({
           <p className="text-lg text-on-surface-variant italic leading-relaxed mb-6">
             {summary}
           </p>
-          <div className="h-px w-24 bg-primary-container/30" />
+          {validPhilosophers.length > 0 && (
+            <div className="mb-4 flex flex-wrap items-center gap-2">
+              <span className="text-[10px] font-label-caps text-outline/60 normal-case tracking-wide shrink-0">
+                参照哲学家
+              </span>
+              {validPhilosophers.map((p, i) => (
+                <span
+                  key={i}
+                  className="text-xs text-outline border border-outline-variant/40 px-2 py-0.5 rounded-sm"
+                >
+                  {p}
+                </span>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </section>

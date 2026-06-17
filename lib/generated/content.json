@@ -1,10 +1,10 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-05-25T10:11:24.204Z",
+  "generatedAt": "2026-06-17T08:10:26.778Z",
   "brand": {
     "siteName": "望江哲学疗愈",
-    "assessmentName": "精神生活质量检测",
-    "assessmentTagline": "一份关于价值、认知、生命与社会关系的自我理解工具"
+    "assessmentName": "哲学倾向图谱",
+    "assessmentTagline": "探索你在价值、认知、生命与关系中的哲学倾向结构"
   },
   "layerOrder": [
     "value",
@@ -85,7 +85,8 @@
         "moderate": "你有时会在原则与现实之间摇摆，尚未形成稳定的内在准则。",
         "blocked": "你更倾向于接受现实的复杂性，原则感有时被搁置或模糊。",
         "severely_blocked": "对错与原则在你生活中较少成为决策依据，更多随情境调整。"
-      }
+      },
+      "unclearDescription": ""
     },
     {
       "key": "wealth_view",
@@ -101,7 +102,8 @@
         "moderate": "你有时清楚自己看重什么，有时仍会用收入或成就衡量自己。",
         "blocked": "收入与成就仍较多地定义你的自我价值感。",
         "severely_blocked": "你较难区分金钱、成功与真正的自我价值，外部证明感较强。"
-      }
+      },
+      "unclearDescription": ""
     },
     {
       "key": "aesthetic_value",
@@ -117,7 +119,8 @@
         "moderate": "你偶尔能感受生活质感，但常被功利任务挤占。",
         "blocked": "生活中的美感与闲暇感较少进入你的日常觉察。",
         "severely_blocked": "生活较多停留在功能与任务层面，质感与美感感受稀薄。"
-      }
+      },
+      "unclearDescription": ""
     },
     {
       "key": "cognitive_integration",
@@ -133,7 +136,8 @@
         "moderate": "你有时能整合思考，有时仍被「想太多」消耗。",
         "blocked": "反复思考与过度分析较多地消耗你的精力。",
         "severely_blocked": "你常被想不通的事困住，知道与做到之间落差明显。"
-      }
+      },
+      "unclearDescription": ""
     },
     {
       "key": "learning_willingness",
@@ -149,7 +153,8 @@
         "moderate": "你的学习动力混合了内在兴趣与外部焦虑。",
         "blocked": "成长焦虑较多地驱动你的学习，内在动力不足。",
         "severely_blocked": "你学了很多，但仍感到焦虑，难以把成长转化为生活。"
-      }
+      },
+      "unclearDescription": ""
     },
     {
       "key": "knowledge_structure",
@@ -165,7 +170,8 @@
         "moderate": "你有时主动建构认知，有时仍被信息流牵着走。",
         "blocked": "碎片化信息较多地影响你，难以形成稳定认知秩序。",
         "severely_blocked": "信息越多你越焦虑，缺乏可靠的认知框架。"
-      }
+      },
+      "unclearDescription": ""
     },
     {
       "key": "creativity",
@@ -181,7 +187,8 @@
         "moderate": "你偶尔有创造与表达，但日常重复感仍较强。",
         "blocked": "重复执行较多地占据你的生活，自我表达出口不足。",
         "severely_blocked": "你感到每天像在重复昨天，难以说出属于自己的东西。"
-      }
+      },
+      "unclearDescription": ""
     },
     {
       "key": "meaning",
@@ -197,7 +204,8 @@
         "moderate": "你有时感到有意义，有时仍被惯性与证明驱动。",
         "blocked": "意义感时常模糊，较多按惯性或他人期待生活。",
         "severely_blocked": "你较多感到生存惯性，难以稳定回答「为什么活着」。"
-      }
+      },
+      "unclearDescription": ""
     },
     {
       "key": "self_identity",
@@ -213,7 +221,8 @@
         "moderate": "你有时清楚自我，有时仍被角色与社会期待定义。",
         "blocked": "你较多地活成别人期待的样子，自我边界不够清晰。",
         "severely_blocked": "抛开职位与身份，你较难稳定地知道自己是谁、要什么。"
-      }
+      },
+      "unclearDescription": ""
     },
     {
       "key": "relationship_building",
@@ -229,7 +238,8 @@
         "moderate": "你有时能守住边界，有时仍不好意思拒绝或感到被掏空。",
         "blocked": "关系中的边界较难守住，消耗感时常出现。",
         "severely_blocked": "你较难在关系中保持清晰边界，常感到被关系掏空。"
-      }
+      },
+      "unclearDescription": ""
     },
     {
       "key": "responsibility",
@@ -245,7 +255,8 @@
         "moderate": "你的责任感混合了自愿与压力，有时仍感到忙不完。",
         "blocked": "你较多感到被责任困住，休息总被「忙完这些」推迟。",
         "severely_blocked": "责任感强烈但多与压力相连，难以感到为自己而活。"
-      }
+      },
+      "unclearDescription": ""
     },
     {
       "key": "love_capacity",
@@ -261,7 +272,8 @@
         "moderate": "你有时能表达情感，有时仍说不出口或倾向逃避。",
         "blocked": "情感表达与修复较多受阻，在乎却难以说出口。",
         "severely_blocked": "情感压抑较多，难以表达、修复或面对关系中的失去。"
-      }
+      },
+      "unclearDescription": ""
     }
   ],
   "questions": [
@@ -3129,5 +3141,5 @@
     "关系与价值承压者",
     "清醒中的成长者"
   ],
-  "profileSummary": "这份报告不是为了判断你是否「正常」，也不是为了给你的精神生活打分。它试图描述你当前在价值判断、认知方式、生命感受与社会关系中的倾向结构，帮助你看见自己正在被什么牵引、被什么消耗，以及可能从哪里重新获得流动感。"
+  "profileSummary": "这份报告不是为了判断你是否「正常」，也不是为了给你的精神生活打分。它试图描述你当前在价值判断、认知方式、生命感受与社会关系中的哲学倾向结构，帮助你看见自己正在被什么牵引、被什么消耗，以及可能从哪里重新获得流动感。"
 }

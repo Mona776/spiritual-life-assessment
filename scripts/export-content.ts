@@ -7,16 +7,16 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { writeCsv } from "./csv-utils.mjs";
 const SITE_NAME = "望江哲学疗愈";
-const ASSESSMENT_NAME = "精神生活质量检测";
+const ASSESSMENT_NAME = "哲学倾向图谱";
 const ASSESSMENT_TAGLINE =
-  "一份关于价值、认知、生命与社会关系的自我理解工具";
+  "探索你在价值、认知、生命与关系中的哲学倾向结构";
 import { TEST_MODULES, LAYER_ORDER } from "../lib/legacy/modules";
 import { DIMENSION_META, LAYER_SUMMARIES } from "../lib/legacy/dimensionMeta";
 import { QUESTIONS } from "../lib/legacy/questions";
 import { LAYER_PORTRAITS } from "../lib/legacy/layerPortraits";
 import { PORTRAITS } from "../lib/legacy/portraits";
 const PROFILE_SUMMARY =
-  "这份报告不是为了判断你是否「正常」，也不是为了给你的精神生活打分。它试图描述你当前在价值判断、认知方式、生命感受与社会关系中的倾向结构，帮助你看见自己正在被什么牵引、被什么消耗，以及可能从哪里重新获得流动感。";
+  "这份报告不是为了判断你是否「正常」，也不是为了给你的精神生活打分。它试图描述你当前在价值判断、认知方式、生命感受与社会关系中的哲学倾向结构，帮助你看见自己正在被什么牵引、被什么消耗，以及可能从哪里重新获得流动感。";
 
 const PHILOSOPHY_BY_LAYER: Record<LayerKey, string[]> = {
   value: [

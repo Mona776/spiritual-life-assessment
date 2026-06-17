@@ -1,5 +1,8 @@
-import { LAYER_ORDER } from "./modules";
-import { matchLayerPortrait, matchPortrait } from "./portraitMatcher";
+import { LAYER_LABELS, LAYER_ORDER } from "./modules";
+import {
+  matchCorePortrait,
+  matchLayerPortrait,
+} from "./portraitMatcher";
 import {
   getDefaultReportImage,
   getPortraitImage,
@@ -8,11 +11,10 @@ import { QUESTIONS } from "./questions";
 import {
   buildScopeNotice,
   buildSecondaryTendencies,
-  getCoreFallbackPortrait,
   getGenericFallbackTitle,
-  getLayerFallbackPortrait,
   getProfileTitleLabel,
   matchCrossLayerTensions,
+  matchReflexiveTensions,
   matchSingleLayerTensions,
   PHILOSOPHY_BY_LAYER,
   PRACTICES_BY_LAYER,
@@ -38,16 +40,48 @@ function getReportScope(completedCount: number): ReportScope {
   return "single_layer";
 }
 
-function pickResources(results: DimensionResult[], count = 3): DimensionResult[] {
-  return [...results]
-    .sort((a, b) => b.rawScore - a.rawScore)
-    .slice(0, count);
+// 单层：精神资源 = 有实际哲学倾向（rawScore >= 4.0 或 < 3.0，即 level 非 moderate）
+// 按距中点远近排序，最多取 3 个
+function pickLayerResources(layerResults: DimensionResult[]): DimensionResult[] {
+  return [...layerResults]
+    .filter((r) => r.rawScore >= 4.0 || r.rawScore < 3.0)
+    .sort((a, b) => Math.abs(b.rawScore - 3.0) - Math.abs(a.rawScore - 3.0))
+    .slice(0, 3);
 }
 
-function pickBlocked(results: DimensionResult[], count = 3): DimensionResult[] {
-  return [...results]
-    .sort((a, b) => a.rawScore - b.rawScore)
-    .slice(0, count);
+// 单层：未竟之问 = rawScore 在 [2.5, 3.5] 内、排除已入精神资源的维度
+function pickLayerUnclear(
+  layerResults: DimensionResult[],
+  resourceKeys: Set<string>
+): DimensionResult[] {
+  return [...layerResults]
+    .filter((r) => !resourceKeys.has(r.key) && r.rawScore >= 2.5 && r.rawScore <= 3.5)
+    .sort((a, b) => Math.abs(a.rawScore - 3.0) - Math.abs(b.rawScore - 3.0))
+    .slice(0, 3);
+}
+
+// 多层：按已完成层面逐层各取 3 个，拼接成有序列表
+function pickResourcesPerLayer(
+  completedLayers: LayerKey[],
+  allResults: DimensionResult[]
+): DimensionResult[] {
+  return completedLayers.flatMap((layer) =>
+    pickLayerResources(allResults.filter((r) => r.layer === layer))
+  );
+}
+
+function pickUnclearPerLayer(
+  completedLayers: LayerKey[],
+  allResults: DimensionResult[],
+  resources: DimensionResult[]
+): DimensionResult[] {
+  const resourceKeys = new Set(resources.map((r) => r.key));
+  return completedLayers.flatMap((layer) =>
+    pickLayerUnclear(
+      allResults.filter((r) => r.layer === layer),
+      resourceKeys
+    )
+  );
 }
 
 function collectPhilosophy(
@@ -68,8 +102,11 @@ function collectPractices(
   layers: LayerKey[],
   portraitPractices?: string[]
 ): string[] {
-  if (portraitPractices?.length) {
-    return portraitPractices.slice(0, 6);
+  const valid = portraitPractices?.filter(
+    (p) => p && !p.includes("待补充")
+  );
+  if (valid?.length) {
+    return valid.slice(0, 6);
   }
   const lines: string[] = [];
   for (const layer of layers) {
@@ -87,16 +124,10 @@ function checkSafetyNotice(answers: Record<string, AnswerValue>): boolean {
   );
 }
 
-function resolvePortraitSource(
-  scope: ReportScope,
-  matched: boolean,
-  usedLibraryFallback: boolean
-): PortraitSource | undefined {
-  if (!matched) return undefined;
-  if (usedLibraryFallback) {
-    return scope === "single_layer" ? "fallback_layer" : "fallback_core";
-  }
-  return scope === "single_layer" ? "layer" : "core";
+function resolvePortraitSource(scope: ReportScope): PortraitSource | undefined {
+  if (scope === "single_layer") return "layer";
+  if (scope === "full") return "core";
+  return undefined;
 }
 
 function applyPortraitToReport(
@@ -129,7 +160,11 @@ export function generateReport(session: UserTestSession): Report | null {
 
   const missingLayers = ALL_LAYERS.filter((l) => !completedLayers.includes(l));
   const scope = getReportScope(completedLayers.length);
-  const profileTitleLabel = getProfileTitleLabel(scope);
+  // 找到最近测试的层面，用于标签显示（full 时显示「主画像」，其余显示「XX层面画像」）
+  const recentLayer =
+    [...session.selectedLayers].reverse().find((l) => completedLayers.includes(l)) ??
+    completedLayers[0];
+  const profileTitleLabel = getProfileTitleLabel(scope, LAYER_LABELS[recentLayer]);
   const focusLayer =
     scope === "single_layer" ? completedLayers[0] : undefined;
 
@@ -138,8 +173,8 @@ export function generateReport(session: UserTestSession): Report | null {
     session.answers
   );
 
-  const resources = pickResources(dimensionResults);
-  const blockedAreas = pickBlocked(dimensionResults);
+  const resources = pickResourcesPerLayer(completedLayers, dimensionResults);
+  const unclearDimensions = pickUnclearPerLayer(completedLayers, dimensionResults, resources);
 
   let coreTensions: ReturnType<typeof matchCrossLayerTensions> = [];
 
@@ -162,20 +197,49 @@ export function generateReport(session: UserTestSession): Report | null {
 
   coreTensions = sortTensions(coreTensions, dimensionResults).slice(0, 3);
 
-  let portrait =
-    scope === "single_layer" && completedLayers[0]
-      ? matchLayerPortrait(completedLayers[0], dimensionResults)
-      : matchPortrait({
-          scope,
-          completedLayers,
-          layerResults,
-          dimensionResults,
-          coreTensions,
-        });
+  const reflexiveTensions = sortTensions(
+    matchReflexiveTensions(completedLayers, dimensionResults),
+    dimensionResults
+  ).slice(0, 2);
+
+  // 画像匹配：新设计中规则穷尽（2^N种组合）所以不再有兜底逻辑
+  let portrait: Portrait | undefined;
+  let layerPortraits: { layer: LayerKey; portrait: Portrait }[] = [];
+
+  // 构建各层面单层画像（full 和 multi_layer 都需要，用于"本次完成" banner）
+  const allLayerPortraits = (scope === "full" || scope === "multi_layer")
+    ? completedLayers
+        .map((layer) => {
+          const p = matchLayerPortrait(layer, dimensionResults);
+          return p ? { layer, portrait: p } : null;
+        })
+        .filter((x): x is { layer: LayerKey; portrait: Portrait } => x !== null)
+    : [];
+
+  if (scope === "full") {
+    portrait = matchCorePortrait({
+      scope,
+      completedLayers,
+      layerResults,
+      dimensionResults,
+      coreTensions,
+    });
+    layerPortraits = allLayerPortraits;
+  } else if (scope === "multi_layer") {
+    layerPortraits = allLayerPortraits;
+    const recentLayer = session.selectedLayers.find((l) =>
+      layerPortraits.some((lp) => lp.layer === l)
+    );
+    portrait = layerPortraits.find((lp) => lp.layer === recentLayer)?.portrait
+      ?? layerPortraits[0]?.portrait;
+  } else {
+    // single_layer
+    if (completedLayers[0]) {
+      portrait = matchLayerPortrait(completedLayers[0], dimensionResults);
+    }
+  }
 
   let portraitSource: PortraitSource | undefined;
-  let usedLibraryFallback = false;
-
   let profileTitle: string;
   let profileSummary: string;
   let profileImageUrl: string;
@@ -185,40 +249,16 @@ export function generateReport(session: UserTestSession): Report | null {
   if (portrait) {
     ({ profileTitle, profileSummary, profileImageUrl, usedPortrait, isFallbackTitle } =
       applyPortraitToReport(portrait, scope));
-    portraitSource = resolvePortraitSource(scope, true, false);
-  } else if (scope === "single_layer" && completedLayers[0]) {
-    const layer = completedLayers[0];
-    const fallback = getLayerFallbackPortrait(layer);
-    if (fallback) {
-      portrait = fallback;
-      usedLibraryFallback = true;
-      ({ profileTitle, profileSummary, profileImageUrl, usedPortrait, isFallbackTitle } =
-        applyPortraitToReport(fallback, scope));
-      portraitSource = "fallback_layer";
-    } else {
-      profileTitle = getGenericFallbackTitle(scope, layer);
-      profileSummary =
-        "当前作答尚未稳定落入某一固定局部类型。以下次级倾向来自维度分析，完成更多层面后可获得更精准的画像。";
-      profileImageUrl = getDefaultReportImage(scope, completedLayers);
-      usedPortrait = false;
-      isFallbackTitle = true;
-    }
+    portraitSource = resolvePortraitSource(scope);
   } else {
-    const fallback = getCoreFallbackPortrait();
-    if (fallback) {
-      portrait = fallback;
-      usedLibraryFallback = true;
-      ({ profileTitle, profileSummary, profileImageUrl, usedPortrait, isFallbackTitle } =
-        applyPortraitToReport(fallback, scope));
-      portraitSource = "fallback_core";
-    } else {
-      profileTitle = getGenericFallbackTitle(scope);
-      profileSummary =
-        "当前作答尚未稳定落入某一固定整体类型。以下次级倾向来自维度分析，补测未完成层面后可获得更完整的主画像。";
-      profileImageUrl = getDefaultReportImage(scope, completedLayers);
-      usedPortrait = false;
-      isFallbackTitle = true;
-    }
+    profileTitle = getGenericFallbackTitle(scope, completedLayers[0]);
+    profileSummary =
+      scope === "full"
+        ? "当前作答尚未稳定落入某一固定整合类型。以下次级倾向来自维度分析。"
+        : "当前作答尚未稳定落入某一固定局部类型。以下次级倾向来自维度分析。";
+    profileImageUrl = getDefaultReportImage(scope, completedLayers);
+    usedPortrait = false;
+    isFallbackTitle = true;
   }
 
   const secondaryTendencies = buildSecondaryTendencies(
@@ -239,9 +279,11 @@ export function generateReport(session: UserTestSession): Report | null {
     scope,
     completedLayers: LAYER_ORDER.filter((l) => completedLayers.includes(l)),
     missingLayers: LAYER_ORDER.filter((l) => missingLayers.includes(l)),
+    recentLayer,
     portraitId: portrait?.id,
     portrait,
     portraitSource,
+    layerPortraits,
     profileImageUrl,
     usedPortrait,
     isFallbackTitle,
@@ -253,8 +295,9 @@ export function generateReport(session: UserTestSession): Report | null {
     layerResults,
     dimensionResults,
     coreTensions,
+    reflexiveTensions,
     resources,
-    blockedAreas,
+    unclearDimensions,
     philosophyLens,
     practices,
     showSafetyNotice: checkSafetyNotice(session.answers),

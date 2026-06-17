@@ -17,6 +17,8 @@ export type ContentDimension = {
   highTrait: string;
   lowTrait: string;
   interpretations: Record<ResultLevel, string>;
+  /** 「未竟之问」区块专用文字，解释此维度立场模糊的哲学意涵 */
+  unclearDescription: string;
 };
 
 export type LayerPortraitRule = {
@@ -33,7 +35,7 @@ export type LayerPortraitRule = {
 
 export type TensionRuleConfig = {
   id: string;
-  scope: "single" | "cross";
+  scope: "single" | "cross" | "reflexive";
   layerScope?: LayerKey;
   title: string;
   description: string;

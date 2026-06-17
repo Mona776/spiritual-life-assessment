@@ -1,4 +1,5 @@
 import { DIMENSION_META, LAYER_SUMMARIES, LEVEL_LABELS } from "./dimensionMeta";
+import { getLayerStateModifier } from "./layerStateModifiers";
 import { LAYER_LABELS } from "./modules";
 import { QUESTIONS } from "./questions";
 import type {
@@ -7,6 +8,7 @@ import type {
   DimensionResult,
   LayerKey,
   LayerResult,
+  LayerState,
   Question,
   ResultLevel,
 } from "./types";
@@ -35,6 +37,16 @@ export function isLow(rawScore: number): boolean {
   return rawScore < 3.0;
 }
 
+/** 自反型张力专用阈值：极强 L 倾向（<2.5，扩展自严格的 <2.0） */
+export function isVeryLow(rawScore: number): boolean {
+  return rawScore < 2.5;
+}
+
+/** 画像匹配专用阈值：normalizedScore ≥ 50 即 rawScore ≥ 3.0 */
+export function isHighForPortrait(rawScore: number): boolean {
+  return rawScore >= 3.0;
+}
+
 export function calculateDimensionScore(
   dimension: DimensionKey,
   questions: Question[],
@@ -51,6 +63,20 @@ export function calculateDimensionScore(
   return valid.reduce((sum, score) => sum + score, 0) / valid.length;
 }
 
+function buildDimensionLevelLabel(
+  level: ResultLevel,
+  leftLabel: string,
+  rightLabel: string
+): string {
+  switch (level) {
+    case "strong":          return `强烈倾向于${rightLabel}`;
+    case "clear":           return `明确倾向于${rightLabel}`;
+    case "moderate":        return `倾向于${rightLabel}`;
+    case "blocked":         return `倾向于${leftLabel}`;
+    case "severely_blocked": return `强烈倾向于${leftLabel}`;
+  }
+}
+
 export function buildDimensionResult(
   dimension: DimensionKey,
   rawScore: number
@@ -64,11 +90,37 @@ export function buildDimensionResult(
     rawScore,
     normalizedScore: normalizeScore(rawScore),
     level,
-    levelLabel: LEVEL_LABELS[level],
+    levelLabel: buildDimensionLevelLabel(level, meta.leftLabel, meta.rightLabel),
     leftLabel: meta.leftLabel,
     rightLabel: meta.rightLabel,
     interpretation: meta.interpretations[level],
+    unclearDescription: meta.unclearDescription ?? "",
   };
+}
+
+/**
+ * 根据层面内3个维度的原始分判断层面哲学状态。
+ * 优先级：层内矛盾 > 立场模糊 > 明确/温和 H/L
+ */
+export function getLayerState(dimScores: number[]): LayerState {
+  const hasStrongH = dimScores.some((s) => s >= 4.0);
+  const hasStrongL = dimScores.some((s) => s < 2.5);
+  const hCount = dimScores.filter((s) => s >= 3.0).length;
+
+  // 层内矛盾：同时存在强 H 和强 L，且不是极端全 H 或全 L
+  if (hasStrongH && hasStrongL && hCount !== 3 && hCount !== 0) {
+    return "contradiction";
+  }
+
+  // 立场模糊：全部维度处于中间地带 [2.5, 3.5]
+  if (dimScores.every((s) => s >= 2.5 && s <= 3.5)) {
+    return "ambiguous";
+  }
+
+  if (hCount === 3) return "clear_h";
+  if (hCount === 2) return "mild_h";
+  if (hCount === 1) return "mild_l";
+  return "clear_l";
 }
 
 export function calculateLayerScore(
@@ -87,6 +139,10 @@ export function buildLayerResult(
 ): LayerResult {
   const rawScore = calculateLayerScore(layer, dimensionResults);
   const level = getLevel(rawScore);
+  const layerDimScores = dimensionResults
+    .filter((r) => r.layer === layer)
+    .map((r) => r.rawScore);
+  const state = getLayerState(layerDimScores);
   return {
     key: layer,
     label: LAYER_LABELS[layer] ?? layer,
@@ -95,6 +151,8 @@ export function buildLayerResult(
     level,
     levelLabel: LEVEL_LABELS[level],
     summary,
+    state,
+    stateModifier: getLayerStateModifier(layer, state),
   };
 }
 

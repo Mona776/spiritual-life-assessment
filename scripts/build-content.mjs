@@ -64,6 +64,7 @@ function build() {
       blocked: r.interp_blocked,
       severely_blocked: r.interp_severely_blocked,
     },
+    unclearDescription: r.interp_unclear ?? "",
   }));
 
   const { records: questionRows } = read("questions.csv");

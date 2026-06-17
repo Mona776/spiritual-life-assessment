@@ -46,8 +46,12 @@ export function getCoreFallbackPortrait(): Portrait | undefined {
   return getCorePortraits().find((p) => p.id === CORE_FALLBACK_PORTRAIT_ID);
 }
 
-export function getProfileTitleLabel(scope: ReportScope): string {
-  return scope === "single_layer" ? "局部画像" : "主画像";
+export function getProfileTitleLabel(
+  scope: ReportScope,
+  recentLayerLabel?: string
+): string {
+  if (scope === "full") return "主画像";
+  return recentLayerLabel ? `${recentLayerLabel}画像` : "局部画像";
 }
 
 function toDimMap(results: DimensionResult[]): DimMap {
@@ -108,6 +112,21 @@ export function matchCrossLayerTensions(
     .map(ruleToTension);
 }
 
+export function matchReflexiveTensions(
+  completedLayers: LayerKey[],
+  dimensionResults: DimensionResult[]
+): CoreTension[] {
+  const dims = toDimMap(dimensionResults);
+  const rules = getTensionRules().filter((r) => r.scope === "reflexive");
+  return rules
+    .filter(
+      (r) =>
+        layersPresent(r.requiredLayers, completedLayers) &&
+        evaluateTensionRule(r, dims, {}, completedLayers)
+    )
+    .map(ruleToTension);
+}
+
 export function sortTensions(
   tensions: CoreTension[],
   dimensionResults: DimensionResult[]
@@ -141,16 +160,10 @@ export function buildSecondaryTendencies(
     const meta = DIMENSION_META[d.key];
     if (!meta) continue;
     if (isHigh(d.rawScore)) phrases.push(meta.highTrait);
-    else if (isLow(d.rawScore)) phrases.push(formatLowTraitPhrase(meta.lowTrait));
+    else if (isLow(d.rawScore)) phrases.push(meta.lowTrait);
   }
 
   return [...new Set(phrases)].slice(0, 4);
-}
-
-function formatLowTraitPhrase(lowTrait: string): string {
-  if (lowTrait.endsWith("模糊")) return lowTrait.replace(/模糊$/, "感待整理");
-  if (lowTrait.endsWith("强")) return `${lowTrait}（待平衡）`;
-  return lowTrait;
 }
 
 export function getGenericFallbackTitle(

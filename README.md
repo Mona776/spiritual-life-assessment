@@ -1,15 +1,15 @@
-# 望江哲学疗愈 · 精神生活质量检测
+# 望江哲学疗愈 · 哲学倾向图谱
 
-望江哲学疗愈旗下的模块化精神生活自我理解测评：价值、认知、生命、社会四个层面，可单层、组合或完整 60 题测试。
+望江哲学疗愈旗下的模块化哲学倾向测评：价值、认知、生命、社会四个层面，可单层、组合或完整 60 题测试。不打分，不诊断，只呈现倾向结构。
 
 ## 内容配置（CSV）
 
 题库、画像、张力规则等可在 `data/csv/` 用表格编辑，构建为 `lib/generated/content.json`。
 
 ```bash
-npm run content:build    # CSV → JSON（改 CSV 后执行）
-npm run content:export   # 从 lib/legacy 重新导出 CSV（少用）
-npm run content:sync     # export + build
+npm run content:build    # CSV → JSON（改 CSV 后执行，日常用这个）
+npm run content:export   # 从 lib/legacy 重新导出 CSV（⚠️ 会覆盖 data/csv/brand.csv 等文件，慎用）
+npm run content:sync     # export + build（同上警告，不推荐日常使用）
 ```
 
 说明见 [data/README.md](data/README.md)。
